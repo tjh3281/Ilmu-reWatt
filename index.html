@@ -1,0 +1,1920 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>reWatt — Pitch deck</title>
+  <meta name="description"
+    content="reWatt turns discarded smartphones into building sensors that cut wasted electricity, watch for fire and keep homes safe.">
+  <link rel="icon" href="assets/images/rewatt-app-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/ilmucode.css">
+</head>
+
+<body>
+  <main class="viewport">
+    <div class="deck" id="deck" aria-roledescription="carousel" aria-label="reWatt pitch deck">
+      <div class="track" id="track">
+
+        <!-- ============ 00a · Intro: the key to Sime Darby Property's future (static) ============ -->
+        <section class="slide in" data-label="The key"
+          aria-label="Slide 1 of 11: One man's trash is another man's treasure. A drawer full of old smartphones: people keep 2 or more old phones at home each, and 52% keep 2 or more unused phones.">
+          <!-- The team's drawer of old phones; the left third stays dark for the words -->
+          <img class="in-photo" src="assets/images/intro-hidden-gem-key.png" alt="" width="1672" height="941">
+          <h2 class="in-title"><span class="in-k">One man&rsquo;s <span class="in-trash"><i>t</i><i>r</i><i>a</i><i>s</i><i>h</i></span> is</span> another man&rsquo;s<br><em>treasure.</em></h2>
+          <!-- The drawer's figures (moved here from A3) -->
+          <div class="in-stats">
+            <p class="in-stat"><b>2<i>+</i></b><span>old phones at home,<br>per person</span></p>
+            <p class="in-stat"><b>52<i>%</i></b><span>of people keep 2+<br>unused phones</span></p>
+          </div>
+          <!-- reWatt's IlmuCode links page (the linktree, ilmucode/links/), as a QR code, bottom right -->
+          <a class="in-qr" href="links/" target="_blank" rel="noopener noreferrer"
+            aria-label="QR code: open reWatt's links page">
+            <img src="assets/images/qr-ilmucode-links.svg" alt="" width="370" height="370">
+            <span class="in-qr-cap"><b>Scan me</b>All reWatt links</span>
+          </a>
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+        </section>
+
+        <!-- ============ 00 · Three problems on campus: energy, fire, theft ============ -->
+        <section class="slide frame s2" data-label="Three problems on campus"
+          aria-label="Slide 2 of 11: Three problems on campus. Electricity waste: lecture halls are often left with the air conditioning and lights on and nobody inside, wasting up to 35% of their energy. Fire cases: 149 fires at Malaysian schools, colleges and universities in 2018 to 2019, detected too late. Theft and loss: 26% of students lose their phone at university, and 1 in 12 lose a laptop.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <!-- One picture broken into three by a Y-shaped crack. Each figure stands in its photo;
+               the burglar breaks through into the panel above -->
+          <h2 class="sr-only">Three problems on campus</h2>
+          <div class="s2-y" aria-hidden="true">
+            <!-- Top: the empty lecture hall, AC and lights on -->
+            <div class="s2-cell s2-wedge">
+              <div class="s2-clip s2-clip-wedge">
+                <img class="s2-photo" src="assets/images/s2-scene.jpg" alt="" width="1920" height="1080">
+                <span class="s2-shade"></span>
+                <div class="s2-words">
+                  <p class="s2-k">Electricity waste</p>
+                  <p class="s2-big"><span class="s2-num" data-text="35%">35%</span></p>
+                  <p class="s2-unit">ENERGY<br>WASTED</p>
+                  <ul class="s2-facts">
+                    <li><span>AC and lights left on in<br><i>empty lecture halls</i></span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <!-- Left: fire -->
+            <div class="s2-cell s2-fire">
+              <div class="s2-clip s2-clip-fire">
+                <img class="s2-photo" src="assets/images/s2-fire.jpg" alt="" width="1920" height="1280">
+                <span class="s2-shade"></span>
+                <div class="s2-words">
+                  <ul class="s2-facts s2-facts-top">
+                    <li><span>the fire was<br><i>detected too late</i></span></li>
+                  </ul>
+                  <p class="s2-k">Fire cases</p>
+                  <p class="s2-big"><span class="s2-num" data-text="149">149</span></p>
+                  <p class="s2-unit">FIRES <small>2018&ndash;2019</small></p>
+                  <p class="s2-cap s2-where">at Malaysian schools,<br><i>colleges and universities</i></p>
+                </div>
+              </div>
+            </div>
+            <!-- Right: theft. Photo behind; the thief cut out over the crack; words in front -->
+            <div class="s2-cell s2-crime">
+              <div class="s2-clip s2-clip-crime">
+                <img class="s2-photo" src="assets/images/s2-burglar.jpg" alt="" width="1920" height="1280">
+                <span class="s2-shade"></span>
+              </div>
+            </div>
+            <img class="s2-breakout" src="assets/images/s2-burglar-cut.png" alt="" width="1215" height="971">
+            <div class="s2-cell s2-crime-front">
+              <div class="s2-clip s2-clip-crime">
+                <div class="s2-words">
+                  <p class="s2-k">Theft &amp; loss</p>
+                  <div class="s2-stack">
+                    <p class="s2-big"><span class="s2-num" data-text="26%">26%</span></p>
+                    <p class="s2-cap"><i>of students lost their phone</i><br>at university</p>
+                    <div class="s2-row">
+                      <p class="s2-big s2-big-sm"><span class="s2-num" data-text="1 in 12">1 in 12</span></p>
+                      <p class="s2-cap"><i>lost a laptop</i><br>at university</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ 03 · Solution: Introducing reWatt ============ -->
+        <section class="slide frame sh" id="hero" data-label="Introducing reWatt"
+          aria-label="Slide 3 of 11: Introducing reWatt. Giving old phones a second life. One module clipped onto an old phone gives three features: fire alarm, security camera and AI energy optimisation. Plug-and-play, supports Type-C and micro-USB; Android 6.0 or later; 100% on-device AI, nothing uploaded; no renovation, magnetic or adhesive.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <p class="kicker sh-kicker" data-reveal style="--i:0">03 · Solution</p>
+
+          <div class="slide-hero sh-main">
+            <div class="copy">
+              <div class="intro-row">
+                <img class="app-icon" src="assets/images/rewatt-app-icon.png" alt="reWatt app icon" width="112"
+                  height="112">
+                <p class="intro">Introducing</p>
+              </div>
+              <h1 class="name">reWatt</h1>
+              <p class="lede">
+                <span class="lede-line lede-main">Giving old phones a second life.</span>
+              </p>
+
+              <ul class="features" aria-label="Features">
+                <li class="feature">
+                  <span class="tile"><img src="assets/images/feature-fire-alarm.png" alt="" width="320"
+                      height="320"></span>
+                  <strong>Fire alarm</strong>
+                </li>
+                <li class="feature">
+                  <span class="tile"><img src="assets/images/feature-security-camera.png" alt="" width="320"
+                      height="320"></span>
+                  <strong>Security camera</strong>
+                </li>
+                <li class="feature">
+                  <span class="tile"><img src="assets/images/feature-energy.png" alt="" width="320"
+                      height="320"></span>
+                  <strong>AI energy optimisation</strong>
+                </li>
+              </ul>
+            </div>
+
+            <div class="stage" id="stage">
+              <!-- Light beam: the inside view projects up out of the module -->
+              <div class="beam-wrap" aria-hidden="true">
+                <div class="float" data-depth="0.8">
+                  <svg class="beam" viewBox="0 0 800 950">
+                    <defs>
+                      <linearGradient id="beamFill" x1="0" y1="1" x2="0" y2="0">
+                        <stop offset="0" stop-color="#09D32F" stop-opacity="0.16" />
+                        <stop offset="0.55" stop-color="#45C3DD" stop-opacity="0.07" />
+                        <stop offset="1" stop-color="#45C3DD" stop-opacity="0" />
+                      </linearGradient>
+                      <linearGradient id="beamEdge" x1="0" y1="1" x2="0" y2="0">
+                        <stop offset="0" stop-color="#0A9F45" stop-opacity="0.55" />
+                        <stop offset="1" stop-color="#45C3DD" stop-opacity="0" />
+                      </linearGradient>
+                    </defs>
+                    <polygon points="397,470 637,470 708,598 330,598" fill="url(#beamFill)" />
+                    <line x1="330" y1="598" x2="397" y2="470" stroke="url(#beamEdge)" stroke-width="1.5" />
+                    <line x1="708" y1="598" x2="637" y2="470" stroke="url(#beamEdge)" stroke-width="1.5" />
+                  </svg>
+                </div>
+              </div>
+
+              <figure class="shot shot-inside">
+                <div class="float" data-depth="1">
+                  <div class="inside-card">
+                    <img src="assets/images/rewatt-inside.png"
+                      alt="Inside the reWatt module: a Type-C 180° adapter, a Type-C 1-to-2 splitter for charge and USB, SGP41 gas sensor, LD2412 radar, SHT31 temperature and humidity sensor and ESP32-C6 controller"
+                      width="260" height="417">
+                  </div>
+                  <svg class="leaders" viewBox="-100 0 480 473" aria-hidden="true">
+                    <polyline class="leader" style="--i:0" points="165,316 -20,230 -40,230" />
+                    <polyline class="leader" style="--i:1" points="121,339 -20,339 -40,339" />
+                    <polyline class="leader" style="--i:2" points="236,361 -20,440 -40,440" />
+                    <polyline class="leader" style="--i:3" points="172,376 336,412 356,412" />
+                    <polyline class="leader" style="--i:4" points="140,45 -20,45 -40,45" />
+                    <polyline class="leader" style="--i:5" points="154,132 -20,118 -40,118" />
+                    <circle class="node" style="--i:0" cx="165" cy="316" r="5" />
+                    <circle class="node" style="--i:1" cx="121" cy="339" r="5" />
+                    <circle class="node" style="--i:2" cx="236" cy="361" r="5" />
+                    <circle class="node" style="--i:3" cx="172" cy="376" r="5" />
+                    <circle class="node" style="--i:4" cx="140" cy="45" r="5" />
+                    <circle class="node" style="--i:5" cx="154" cy="132" r="5" />
+                  </svg>
+                  <figcaption>What’s inside</figcaption>
+                  <ul class="labels">
+                    <li style="--i:0; top:230px">SGP41</li>
+                    <li style="--i:1; top:339px">LD2412</li>
+                    <li style="--i:2; top:440px">ESP32-C6</li>
+                    <li style="--i:4; top:45px">Type-C 180° adapter</li>
+                    <li style="--i:5; top:118px">Type-C 1-to-2 splitter (charge + USB)</li>
+                  </ul>
+                  <ul class="labels labels-right">
+                    <li style="--i:3; top:412px">SHT31</li>
+                  </ul>
+                </div>
+              </figure>
+
+              <figure class="shot shot-phone">
+                <div class="float" data-depth="0.6">
+                  <div class="ground" aria-hidden="true"></div>
+                  <div class="phone-art"><img src="assets/images/rewatt-on-phone.png"
+                      alt="reWatt module clipped onto the back of an old Android phone" width="772" height="349"></div>
+                </div>
+                <figcaption>Clips onto the back of any old phone</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- Key facts -->
+          <ul class="sh-facts" aria-label="Key facts">
+            <li data-reveal style="--i:8">
+              <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <path d="M9 3v4.5M15 3v4.5" />
+                  <path d="M6.8 7.5h10.4v3.6a5.2 5.2 0 0 1-10.4 0z" />
+                  <path d="M12 16.3V21" />
+                </svg></span>
+              <span><b><span class="text-accent">Plug-and-play</span> module</b><em>supports Type-C and
+                  micro-USB</em></span>
+            </li>
+            <li data-reveal style="--i:9">
+              <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <rect x="6.5" y="2.8" width="11" height="18.4" rx="2.4" />
+                  <path d="M10.5 18h3" />
+                </svg></span>
+              <span><b>Android 6.0+</b><em>any old phone</em></span>
+            </li>
+            <li data-reveal style="--i:10">
+              <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <rect x="6" y="6" width="12" height="12" rx="2.4" />
+                  <path
+                    d="M9.5 2.8v3.2M14.5 2.8v3.2M9.5 18v3.2M14.5 18v3.2M2.8 9.5H6M2.8 14.5H6M18 9.5h3.2M18 14.5h3.2" />
+                  <path d="M9.6 12.2l1.6 1.6 3.2-3.4" />
+                </svg></span>
+              <span><b><span class="num-accent">100%</span> on-device AI</b><em>nothing uploaded</em></span>
+            </li>
+            <li data-reveal style="--i:11">
+              <span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24">
+                  <path d="M6 4v7a6 6 0 0 0 12 0V4" />
+                  <path d="M6 4h3.5v7a2.5 2.5 0 0 0 5 0V4H18" />
+                  <path d="M6 7.5h3.5M14.5 7.5H18" />
+                </svg></span>
+              <span><b><span class="num-accent">0</span> renovation</b><em>magnetic or adhesive</em></span>
+            </li>
+          </ul>
+        </section>
+
+        <!-- ============ 04 · Solution: Fire alarm ============ -->
+        <section class="slide frame sd sd-fire" data-label="Solution: Fire alarm"
+          aria-label="Slide 4 of 11: Solution, Fire alarm. Industrial chemical gas sensor. Superior to smoke alarms.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">04 · Solution · Fire alarm</p>
+            <h2 class="headline" data-reveal style="--i:1">Industrial chemical gas sensor. Superior to smoke alarms.</h2>
+          </header>
+
+          <div class="body">
+            <!-- Top half: how the feature works -->
+            <section class="sd-lane" data-reveal style="--i:2" aria-label="How the fire alarm works">
+              <div class="sd-flow">
+                <ol class="sd-steps">
+                  <li><svg class="sd-ico" viewBox="0 0 24 24" aria-hidden="true">
+                      <rect x="6" y="6" width="12" height="12" rx="2.4" />
+                      <path d="M9.5 3v3M14.5 3v3M9.5 18v3M14.5 18v3M3 9.5h3M3 14.5h3M18 9.5h3M18 14.5h3" />
+                    </svg><b>Gas sensing</b><span>SGP41 watches VOC and NOx, 24/7</span></li>
+                  <li><svg class="sd-ico" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M3 15.5h4l2.5-8 3 11 2.5-7H21" />
+                    </svg><b>VOC spike</b><span>earliest warning: wires overheat or gas leaks</span></li>
+                  <li><svg class="sd-ico" viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M12 3c.8 3.2 4.8 5.4 4.8 10.2a4.8 4.8 0 0 1-9.6 0c0-2.3 1.2-3.8 2.5-4.9.1 1.7.9 2.8 2 3.3C11.2 8.8 11.4 5.7 12 3z" />
+                    </svg><b>NOx rise</b><span>flaming: something is burning</span></li>
+                  <li><svg class="sd-ico" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z" />
+                      <path d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" />
+                    </svg><b>Loud siren</b><span>+ alert on the app</span></li>
+                </ol>
+              </div>
+            </section>
+
+            <!-- Bottom half: the phone the demo runs on (placeholder) -->
+            <div class="sd-stage" data-reveal style="--i:3">
+              <div class="sd-phone">
+                <span class="sd-phone-btn sd-phone-btn-1" aria-hidden="true"></span>
+                <span class="sd-phone-btn sd-phone-btn-2" aria-hidden="true"></span>
+                <div class="sd-screen sd-screen-video">
+                  <video poster="assets/images/demo-fire-alarm-poster.jpg" autoplay muted loop playsinline
+                    preload="auto"
+                    aria-label="Screen recording of the reWatt app's fire tab: the VOC index climbs from normal through caution, a full-screen fire alert rings and is dismissed, and the tab shows fire risk">
+                    <source src="assets/videos/demo-fire-alarm.webm" type="video/webm">
+                    <source src="assets/videos/demo-fire-alarm.mp4" type="video/mp4">
+                  </video>
+                  <img class="print-poster" src="assets/images/demo-fire-alarm-poster.jpg" alt="" aria-hidden="true">
+                </div>
+              </div>
+              <!-- Scan to watch: the full demo on Google Drive, for the PDF where the recording can't play -->
+              <a class="sd-qr"
+                href="https://drive.google.com/file/d/1D5Ikb9wJVIfUY4qT2zOhr_Z4yc4ERa4x/view?usp=drive_link"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="QR code: watch the fire alarm demo video on Google Drive">
+                <span class="sd-qr-code"><svg viewBox="-1 -1 35 35" shape-rendering="crispEdges" aria-hidden="true">
+                    <path class="qrline" stroke="#111113"
+                      d="M0 0.5h7m3 0h1m1 0h1m1 0h1m3 0h3m2 0h1m2 0h7m-33 1h1m5 0h1m1 0h1m1 0h1m3 0h4m2 0h3m3 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m5 0h1m5 0h1m2 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m1 0h1m1 0h2m3 0h1m2 0h3m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m6 0h1m3 0h2m1 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h2m1 0h2m1 0h3m4 0h2m1 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-24 1h3m2 0h2m3 0h5m-24 1h5m1 0h4m1 0h1m2 0h1m1 0h1m3 0h1m3 0h2m1 0h1m1 0h1m1 0h1m-32 1h1m1 0h1m2 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h2m2 0h1m2 0h1m2 0h1m3 0h3m-32 1h2m1 0h1m1 0h1m3 0h1m2 0h1m1 0h1m2 0h1m3 0h1m2 0h2m1 0h2m1 0h1m-30 1h4m6 0h1m2 0h2m2 0h1m1 0h3m1 0h2m3 0h1m-31 1h3m2 0h2m1 0h3m1 0h8m2 0h4m1 0h3m-26 1h1m15 0h2m1 0h2m1 0h1m4 0h2m-31 1h3m1 0h2m1 0h4m2 0h1m4 0h3m2 0h4m2 0h1m-30 1h4m1 0h2m1 0h2m2 0h1m3 0h4m3 0h2m1 0h1m1 0h1m-31 1h1m1 0h1m1 0h3m3 0h4m2 0h2m2 0h1m2 0h3m1 0h2m2 0h1m-32 1h2m1 0h2m3 0h1m1 0h1m1 0h1m1 0h3m2 0h2m2 0h1m2 0h2m1 0h1m1 0h2m-30 1h6m1 0h1m1 0h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m3 0h1m1 0h1m-27 1h1m1 0h4m1 0h1m3 0h1m4 0h3m1 0h2m3 0h1m-31 1h1m4 0h5m2 0h3m1 0h1m2 0h2m2 0h3m1 0h2m2 0h1m-32 1h1m1 0h2m6 0h1m1 0h5m2 0h1m1 0h3m2 0h1m2 0h1m1 0h2m-33 1h1m1 0h1m1 0h3m8 0h1m5 0h1m3 0h5m1 0h1m-32 1h1m1 0h2m1 0h1m1 0h5m6 0h2m1 0h4m4 0h2m-31 1h1m3 0h3m6 0h1m1 0h4m2 0h2m1 0h5m3 0h1m-25 1h1m1 0h2m1 0h1m2 0h1m2 0h3m2 0h1m3 0h3m1 0h1m-33 1h7m1 0h1m1 0h1m2 0h3m1 0h2m1 0h5m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m7 0h2m2 0h2m1 0h1m1 0h2m3 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m1 0h3m2 0h1m1 0h1m4 0h6m1 0h1m-32 1h1m1 0h3m1 0h1m1 0h2m1 0h1m2 0h1m1 0h2m1 0h4m2 0h1m2 0h1m1 0h1m-31 1h1m1 0h3m1 0h1m1 0h2m3 0h6m1 0h4m2 0h1m4 0h1m-32 1h1m5 0h1m1 0h3m1 0h1m3 0h1m1 0h1m2 0h2m2 0h1m3 0h2m-31 1h7m1 0h7m4 0h1m1 0h2m1 0h2m1 0h2m2 0h1" />
+                  </svg></span>
+                <span class="sd-qr-cap"><b>Watch the demo</b>Scan to play the video</span>
+              </a>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ============ 05 · Solution: Security camera ============ -->
+        <section class="slide frame sd sd-security" data-label="Solution: Security camera"
+          aria-label="Slide 5 of 11: Solution, Security camera. Silent for family, loud warning for intruders.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">05 · Solution · Security camera</p>
+            <h2 class="headline" data-reveal style="--i:1">Silent for family, loud warning for intruders.</h2>
+          </header>
+
+          <div class="body">
+            <!-- Top half: how the feature works -->
+            <section class="sd-lane" data-reveal style="--i:2" aria-label="How the security camera works">
+              <div class="sd-flow">
+                <ol class="sd-steps sd-steps-fork">
+                  <li><svg class="sd-ico" viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="17" r="1.6" />
+                      <path d="M8.5 13.4a5 5 0 0 1 7 0M6 10.9a8.5 8.5 0 0 1 12 0" />
+                    </svg><b>Presence</b><span>LD2412 radar wakes the camera</span></li>
+                  <li><svg class="sd-ico" viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="8" />
+                      <path d="M9.2 10v.2M14.8 10v.2" />
+                      <path d="M8.8 14.4c1.8 1.6 4.6 1.6 6.4 0" />
+                    </svg><b>Face recognition</b><span>InsightFace buffalo_s, on-device</span></li>
+                  <!-- Then it splits: a face goes to the family check; no face goes to the person check -->
+                  <li class="sd-fork">
+                    <div class="sd-branch">
+                      <span class="sd-branch-k">Face seen</span>
+                      <svg class="sd-ico" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 3.2 5 6v5.4c0 4.2 3 7.6 7 9.4 4-1.8 7-5.2 7-9.4V6z" />
+                        <path d="M9 12l2.2 2.2 4.2-4.4" />
+                      </svg>
+                      <div><b>Family?</b><span><span class="sd-yes">✓ stays silent</span> · <span class="sd-no">✗ strobe
+                            + alert</span></span></div>
+                    </div>
+                    <div class="sd-branch">
+                      <span class="sd-branch-k">No face</span>
+                      <svg class="sd-ico" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="12" r="7.5" />
+                        <circle cx="12" cy="12" r="2.6" />
+                      </svg>
+                      <div><b>Real person?</b><span>YOLO26n, even masked or from behind → still record</span></div>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+            </section>
+
+            <!-- Bottom half: the phone the demo runs on (placeholder) -->
+            <div class="sd-stage" data-reveal style="--i:3">
+              <div class="sd-phone">
+                <span class="sd-phone-btn sd-phone-btn-1" aria-hidden="true"></span>
+                <span class="sd-phone-btn sd-phone-btn-2" aria-hidden="true"></span>
+                <div class="sd-screen sd-screen-video">
+                  <video poster="assets/images/demo-security-camera-poster.jpg" autoplay muted loop playsinline
+                    preload="auto"
+                    aria-label="Screen recording of the reWatt app's security tab: the camera is armed with its event history beside it, an unrecognised person walks in, and a full-screen intruder alert rings, storing the face for a police report, before it is dismissed">
+                    <source src="assets/videos/demo-security-camera.webm" type="video/webm">
+                    <source src="assets/videos/demo-security-camera.mp4" type="video/mp4">
+                  </video>
+                  <img class="print-poster" src="assets/images/demo-security-camera-poster.jpg" alt=""
+                    aria-hidden="true">
+                </div>
+              </div>
+              <!-- Scan to watch: the full demo on Google Drive, for the PDF where the recording can't play -->
+              <a class="sd-qr"
+                href="https://drive.google.com/file/d/12kiUJlbJH2OGelLvhLfvg9352WNgYRdD/view?usp=drive_link"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="QR code: watch the security camera demo video on Google Drive">
+                <span class="sd-qr-code"><svg viewBox="-1 -1 35 35" shape-rendering="crispEdges" aria-hidden="true">
+                    <path class="qrline" stroke="#111113"
+                      d="M0 0.5h7m3 0h1m1 0h2m1 0h4m1 0h1m2 0h1m2 0h7m-33 1h1m5 0h1m1 0h1m1 0h1m2 0h5m3 0h2m3 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m5 0h1m3 0h1m2 0h1m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m1 0h5m3 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m5 0h2m1 0h2m1 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h2m1 0h5m1 0h1m3 0h2m1 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-24 1h3m2 0h1m6 0h3m-24 1h5m1 0h4m1 0h1m2 0h4m1 0h1m4 0h2m1 0h1m1 0h1m1 0h1m-29 1h1m1 0h1m4 0h1m1 0h3m3 0h1m1 0h1m2 0h1m2 0h1m3 0h3m-33 1h1m1 0h1m2 0h3m2 0h1m4 0h2m5 0h1m2 0h2m1 0h2m1 0h1m-32 1h3m2 0h1m1 0h2m3 0h1m1 0h3m2 0h1m1 0h3m1 0h2m3 0h1m-31 1h2m2 0h1m1 0h1m2 0h2m1 0h1m1 0h4m1 0h1m2 0h4m1 0h3m-29 1h1m2 0h2m1 0h1m6 0h1m2 0h2m1 0h2m1 0h2m1 0h1m4 0h2m-31 1h2m1 0h2m4 0h3m1 0h2m4 0h2m2 0h4m2 0h1m-32 1h3m1 0h2m1 0h1m1 0h1m1 0h1m6 0h2m1 0h1m3 0h2m1 0h1m1 0h1m-30 1h3m1 0h2m1 0h9m6 0h3m1 0h2m2 0h1m-30 1h1m1 0h2m2 0h3m1 0h1m4 0h4m2 0h1m2 0h2m1 0h1m1 0h2m-33 1h1m1 0h2m2 0h2m1 0h1m2 0h1m1 0h3m5 0h1m2 0h1m3 0h1m1 0h1m-32 1h1m1 0h1m4 0h1m4 0h1m2 0h1m2 0h1m1 0h4m1 0h2m3 0h1m-29 1h1m2 0h4m3 0h1m1 0h1m1 0h2m1 0h1m3 0h3m1 0h2m2 0h1m-32 1h1m2 0h1m4 0h1m1 0h1m1 0h1m6 0h5m2 0h1m2 0h1m1 0h2m-33 1h1m2 0h1m2 0h1m1 0h2m4 0h4m3 0h1m3 0h5m1 0h1m-32 1h1m1 0h1m1 0h1m2 0h1m2 0h2m4 0h1m1 0h2m1 0h4m4 0h2m-31 1h1m2 0h2m1 0h2m1 0h2m2 0h1m1 0h1m1 0h1m1 0h1m4 0h5m3 0h1m-25 1h1m2 0h1m1 0h1m2 0h3m1 0h3m1 0h1m3 0h3m1 0h1m-33 1h7m1 0h1m4 0h3m2 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m3 0h1m3 0h1m1 0h1m1 0h1m1 0h2m1 0h2m3 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h5m3 0h1m1 0h1m1 0h6m1 0h1m-32 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m1 0h3m1 0h1m4 0h1m2 0h1m1 0h1m-31 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h3m4 0h1m2 0h1m2 0h1m4 0h1m-32 1h1m5 0h1m1 0h3m1 0h1m3 0h1m1 0h1m2 0h2m2 0h1m3 0h2m-31 1h7m1 0h1m2 0h5m1 0h1m1 0h1m2 0h1m1 0h2m1 0h2m2 0h1" />
+                  </svg></span>
+                <span class="sd-qr-cap"><b>Watch the demo</b>Scan to play the video</span>
+              </a>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ============ 06 · Solution: Energy optimisation ============ -->
+        <section class="slide frame sd sd-energy" data-label="Solution: Energy optimisation"
+          aria-label="Slide 6 of 11: Solution, Energy optimisation. Cooling for the people actually in the room.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">06 · Solution · Energy optimisation</p>
+            <h2 class="headline" data-reveal style="--i:1">Cooling for the people actually in the room.</h2>
+          </header>
+
+          <div class="body">
+            <!-- Top half: how the feature works -->
+            <section class="sd-lane" data-reveal style="--i:2" aria-label="How the energy optimisation works">
+              <div class="sd-flow sd-groups">
+                <div class="sd-group">
+                  <p class="sd-group-k">Someone in the room</p>
+                  <ol class="sd-steps sd-steps-2">
+                    <li><svg class="sd-ico" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="9" cy="8" r="2.6" />
+                        <path d="M4.5 18.5c.6-3 2.4-4.6 4.5-4.6s3.9 1.6 4.5 4.6" />
+                        <circle cx="16.6" cy="9" r="2.2" />
+                        <path d="M15.2 13.7c2.3-.2 3.8 1.3 4.4 4.6" />
+                      </svg><b>Headcount</b><span>YOLO26n, on-device</span></li>
+                    <li><svg class="sd-ico" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M10 14.4V5a2 2 0 0 1 4 0v9.4a3.6 3.6 0 1 1-4 0z" />
+                        <path d="M12 9v6.6" />
+                      </svg><b>Right AC setting</b><span class="sd-one-line">headcount + SHT31 temp &amp;
+                        humidity</span></li>
+                  </ol>
+                </div>
+                <div class="sd-group">
+                  <p class="sd-group-k">Nobody in the room</p>
+                  <ol class="sd-steps sd-steps-2">
+                    <li><svg class="sd-ico" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="8" r="2.8" />
+                        <path d="M6.5 19c.7-3.4 2.8-5.2 5.5-5.2s4.8 1.8 5.5 5.2" />
+                        <path d="M4 4l16 16" />
+                      </svg><b>Zero headcount</b><span>no one for 10 min · LD2412 radar</span></li>
+                    <li><svg class="sd-ico" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 3.2v8" />
+                        <path d="M7.2 6.4a7 7 0 1 0 9.6 0" />
+                      </svg><b>Lights &amp; fan off</b><span>switched off automatically</span></li>
+                  </ol>
+                </div>
+              </div>
+            </section>
+
+            <!-- Bottom half: the phone the demo runs on (placeholder) -->
+            <div class="sd-stage" data-reveal style="--i:3">
+              <div class="sd-phone">
+                <span class="sd-phone-btn sd-phone-btn-1" aria-hidden="true"></span>
+                <span class="sd-phone-btn sd-phone-btn-2" aria-hidden="true"></span>
+                <div class="sd-screen sd-screen-video">
+                  <video poster="assets/images/demo-energy-poster.jpg" autoplay muted loop playsinline preload="auto"
+                    aria-label="Screen recording of the reWatt app's energy tab: the camera counts one person, then up to five, as the temperature, humidity and occupancy readings update, and when the room reaches 27°C it lowers the AC">
+                    <source src="assets/videos/demo-energy.webm" type="video/webm">
+                    <source src="assets/videos/demo-energy.mp4" type="video/mp4">
+                  </video>
+                  <img class="print-poster" src="assets/images/demo-energy-poster.jpg" alt="" aria-hidden="true">
+                </div>
+              </div>
+              <!-- Scan to watch: the full demo on Google Drive, for the PDF where the recording can't play -->
+              <a class="sd-qr"
+                href="https://drive.google.com/file/d/1R0H2Dg7sKZ-nrVYzAc4Cc5LWtpFKwWXT/view?usp=drive_link"
+                target="_blank" rel="noopener noreferrer"
+                aria-label="QR code: watch the energy optimisation demo video on Google Drive">
+                <span class="sd-qr-code"><svg viewBox="-1 -1 35 35" shape-rendering="crispEdges" aria-hidden="true">
+                    <path class="qrline" stroke="#111113"
+                      d="M0 0.5h7m3 0h1m1 0h1m2 0h5m3 0h1m2 0h7m-33 1h1m5 0h1m1 0h1m1 0h1m2 0h3m5 0h2m3 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m5 0h1m2 0h1m3 0h1m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m1 0h1m1 0h4m1 0h2m1 0h3m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m3 0h1m2 0h3m1 0h2m1 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h2m1 0h3m1 0h1m1 0h1m2 0h3m1 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-24 1h3m2 0h3m1 0h2m1 0h3m-24 1h5m1 0h4m1 0h1m1 0h5m1 0h1m4 0h2m1 0h1m1 0h1m1 0h1m-31 1h5m4 0h1m1 0h1m1 0h1m1 0h1m3 0h1m2 0h1m2 0h1m3 0h3m-33 1h2m4 0h2m2 0h1m2 0h6m1 0h1m1 0h1m2 0h2m1 0h2m1 0h1m-32 1h2m5 0h2m3 0h1m1 0h1m1 0h1m1 0h2m1 0h3m1 0h2m3 0h1m-31 1h1m2 0h4m2 0h2m1 0h1m1 0h3m3 0h1m1 0h4m1 0h3m-30 1h1m1 0h3m4 0h1m4 0h3m2 0h3m1 0h2m1 0h1m4 0h2m-33 1h3m3 0h1m2 0h1m1 0h5m1 0h1m2 0h3m2 0h4m2 0h1m-30 1h1m5 0h1m1 0h2m2 0h3m1 0h4m3 0h2m1 0h1m1 0h1m-28 1h1m1 0h2m1 0h1m1 0h3m1 0h1m5 0h1m2 0h3m1 0h2m2 0h1m-31 1h1m2 0h1m2 0h1m4 0h6m1 0h1m3 0h1m2 0h2m1 0h1m1 0h2m-32 1h1m2 0h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m2 0h1m3 0h1m1 0h1m-32 1h3m5 0h3m1 0h1m2 0h2m2 0h5m1 0h2m3 0h1m-30 1h2m1 0h3m5 0h1m1 0h4m5 0h3m1 0h2m2 0h1m-32 1h1m2 0h1m1 0h1m3 0h1m2 0h1m1 0h1m2 0h1m1 0h5m2 0h1m2 0h1m1 0h2m-33 1h1m1 0h1m1 0h1m1 0h1m3 0h1m3 0h5m2 0h1m3 0h5m1 0h1m-32 1h1m1 0h2m1 0h1m1 0h1m3 0h1m6 0h1m1 0h5m4 0h2m-31 1h1m1 0h3m1 0h2m2 0h1m2 0h1m1 0h1m5 0h2m1 0h5m3 0h1m-25 1h1m2 0h1m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m3 0h3m1 0h1m-33 1h7m1 0h1m4 0h4m1 0h1m4 0h2m1 0h1m1 0h1m1 0h2m-32 1h1m5 0h1m3 0h1m3 0h1m4 0h1m1 0h1m1 0h2m3 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m2 0h4m1 0h1m2 0h1m3 0h6m1 0h1m-32 1h1m1 0h3m1 0h1m1 0h1m2 0h1m2 0h3m1 0h2m1 0h2m2 0h1m2 0h1m1 0h1m-31 1h1m1 0h3m1 0h1m1 0h2m3 0h3m1 0h2m2 0h1m1 0h1m2 0h1m4 0h1m-32 1h1m5 0h1m1 0h2m2 0h1m2 0h2m4 0h1m3 0h1m3 0h2m-31 1h7m1 0h1m2 0h9m1 0h2m1 0h2m1 0h2m2 0h1" />
+                  </svg></span>
+                <span class="sd-qr-cap"><b>Watch the demo</b>Scan to play the video</span>
+              </a>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ============ 07 · System architecture ============ -->
+        <section class="slide frame s7" data-label="System architecture"
+          aria-label="Slide 7 of 11: System architecture. Three sensors, one ESP32-C6, one old phone, one app.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">07 · System architecture</p>
+            <h2 class="headline" data-reveal style="--i:1">Three sensors, one ESP32-C6, one old phone, one app.</h2>
+          </header>
+
+          <div class="body">
+            <div class="s7-flow">
+
+              <!-- 1 · Sensors -->
+              <section class="s7-col s7-sensors" aria-label="Sensors">
+                <p class="s7-step" data-reveal style="--i:2"><span>1</span>Sensors</p>
+                <!-- The boards themselves, cut out of their backgrounds: no cards. Name on the left,
+                     board on the right, where its wire leaves for the controller -->
+                <article class="s7-sensor s7-ld" data-reveal style="--i:2">
+                  <p><b>LD2412</b><span>mmWave human presence</span></p>
+                  <span class="s7-sensor-pic"><img src="assets/images/s7-ld2412.png" alt="" width="322"
+                      height="123"></span>
+                </article>
+                <article class="s7-sensor" data-reveal style="--i:3">
+                  <p><b>SHT31</b><span>temperature &amp; humidity</span></p>
+                  <span class="s7-sensor-pic"><img src="assets/images/s7-sht31.png" alt="" width="300"
+                      height="373"></span>
+                </article>
+                <article class="s7-sensor" data-reveal style="--i:4">
+                  <p><b>SGP41</b><span>VOC + NOx chemical gases</span></p>
+                  <span class="s7-sensor-pic"><img src="assets/images/s7-sgp41.png" alt="" width="300"
+                      height="375"></span>
+                </article>
+              </section>
+
+              <!-- sensors → ESP32-C6: three white wires, one per board. Drawn in slide pixels (the
+                   column is 58 × 703): each starts under its sensor's right edge (y 112, 351, 590)
+                   and ends on a pad on the controller's left edge (x 69; the top, middle and bottom
+                   pads at y 257, 351, 445). Every wire is drawn twice: a grey casing, then the white -->
+              <svg class="s7-links s7-links-in s7-wires" viewBox="0 0 58 703" preserveAspectRatio="none"
+                aria-hidden="true">
+                <path class="s7-link s7-wire-case" d="M-12 112.5 C 38 112.5, 20 257.4, 69 257.4" />
+                <path class="s7-link s7-wire" d="M-12 112.5 C 38 112.5, 20 257.4, 69 257.4" />
+                <path class="s7-link s7-wire-case" d="M-12 351.2 H69" />
+                <path class="s7-link s7-wire" d="M-12 351.2 H69" />
+                <path class="s7-link s7-wire-case" d="M-12 590.2 C 38 590.2, 20 445.4, 69 445.4" />
+                <path class="s7-link s7-wire" d="M-12 590.2 C 38 590.2, 20 445.4, 69 445.4" />
+              </svg>
+
+              <!-- 2 · Controller -->
+              <section class="s7-col s7-mid s7-ctrl" aria-label="Controller">
+                <p class="s7-step" data-reveal style="--i:5"><span>2</span>Controller</p>
+                <article class="s7-node s7-esp" data-reveal style="--i:5">
+                  <span class="s7-esp-pic"><img src="assets/images/s7-esp32c6.png" alt="" width="420"
+                      height="554"></span>
+                  <h3>ESP32-C6</h3>
+                </article>
+              </section>
+
+              <!-- ESP32-C6 → phone -->
+              <div class="s7-hop" aria-hidden="true">
+                <span class="s7-hop-label">serial data</span>
+                <svg viewBox="0 0 60 20">
+                  <path d="M2 10h52M46 3l8 7-8 7" />
+                </svg>
+              </div>
+
+              <!-- 3 · Old phone -->
+              <section class="s7-col s7-mid s7-brain" aria-label="Old phone">
+                <p class="s7-step" data-reveal style="--i:6"><span>3</span>Brain</p>
+                <article class="s7-node s7-phone" data-reveal style="--i:6">
+                  <h3>Old phone CPU</h3>
+                  <p>Processes the serial data into actions</p>
+                  <!-- the phone, mirrored so its port and the module sit on the left, over the picture
+                       of the module's insides; the module projects down onto that picture -->
+                  <span class="s7-phone-pic"><img src="assets/images/rewatt-on-phone.png" alt="" width="772"
+                      height="349"></span>
+                  <!-- In the card's own pixels (400 × 811): the module's underside runs x 73–244 at
+                       y 254; the picture of its insides spans x 22–206 from y 486 -->
+                  <svg class="s7-beam" viewBox="0 0 400 811" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                      <linearGradient id="s7BeamFill" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0" stop-color="#0A9F45" stop-opacity="0.32" />
+                        <stop offset="0.5" stop-color="#0A9F45" stop-opacity="0.15" />
+                        <stop offset="1" stop-color="#0A9F45" stop-opacity="0" />
+                      </linearGradient>
+                      <filter id="s7BeamSoft" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="3" />
+                      </filter>
+                    </defs>
+                    <polygon points="78,250 240,250 214,650 14,650" fill="url(#s7BeamFill)" filter="url(#s7BeamSoft)" />
+                  </svg>
+                  <figure class="s7-in" role="img"
+                    aria-label="Inside the reWatt module: a Type-C 180 degree adapter and a Type-C 1-to-2 splitter to the phone, the SGP41, LD2412 and SHT31 sensors, and the ESP32-C6 controller.">
+                    <figcaption>Inside the module</figcaption>
+                    <div class="s7-in-art">
+                      <img src="assets/images/rewatt-inside.png" alt="" width="293" height="470">
+                      <svg viewBox="0 0 204 295" aria-hidden="true">
+                        <path class="s7-in-halo" d="M79 12L194 14H202" />
+                        <path class="s7-in-leader" style="--i:0" pathLength="1" d="M79 12L194 14H202" />
+                        <path class="s7-in-halo" d="M90 74L194 68H202" />
+                        <path class="s7-in-leader" style="--i:1" pathLength="1" d="M90 74L194 68H202" />
+                        <path class="s7-in-halo" d="M97 204L194 122H202" />
+                        <path class="s7-in-leader" style="--i:2" pathLength="1" d="M97 204L194 122H202" />
+                        <path class="s7-in-halo" d="M66 220L194 176H202" />
+                        <path class="s7-in-leader" style="--i:3" pathLength="1" d="M66 220L194 176H202" />
+                        <path class="s7-in-halo" d="M147 236L194 230H202" />
+                        <path class="s7-in-leader" style="--i:4" pathLength="1" d="M147 236L194 230H202" />
+                        <path class="s7-in-halo" d="M101 246L194 284H202" />
+                        <path class="s7-in-leader" style="--i:5" pathLength="1" d="M101 246L194 284H202" />
+                        <circle class="s7-in-node" style="--i:0" cx="79" cy="12" r="4" />
+                        <circle class="s7-in-node" style="--i:1" cx="90" cy="74" r="4" />
+                        <circle class="s7-in-node" style="--i:2" cx="97" cy="204" r="4" />
+                        <circle class="s7-in-node" style="--i:3" cx="66" cy="220" r="4" />
+                        <circle class="s7-in-node" style="--i:4" cx="147" cy="236" r="4" />
+                        <circle class="s7-in-node" style="--i:5" cx="101" cy="246" r="4" />
+                      </svg>
+                      <ul>
+                        <li style="--i:0; top:14px"><b>Type-C 180° adapter</b><span>plugs into the phone</span></li>
+                        <li style="--i:1; top:68px"><b>Type-C splitter</b><span>1-to-2: charge + USB</span></li>
+                        <li style="--i:2; top:122px"><b>SGP41</b><span>VOC + NOx gases</span></li>
+                        <li style="--i:3; top:176px"><b>LD2412</b><span>mmWave presence</span></li>
+                        <li style="--i:4; top:230px"><b>ESP32-C6</b><span>the controller</span></li>
+                        <li style="--i:5; top:284px"><b>SHT31</b><span>temp &amp; humidity</span></li>
+                      </ul>
+                    </div>
+                  </figure>
+                </article>
+              </section>
+
+              <!-- Power: what the module and phone draw, idle vs when someone arrives -->
+              <article class="s7-power-card" data-reveal style="--i:7"
+                aria-label="Power use: 0.26 watts on standby, 3.4 watts during a 15-second AI burst when a person is detected">
+                <p class="s7-power-title">Power draw</p>
+                <div class="s7-power">
+                  <!-- Readings as on an old digital meter: seven-segment digits, the unlit segments just visible -->
+                  <p><b class="s7-meter"><svg viewBox="0 0 76 36" width="76" height="36" aria-hidden="true">
+                        <defs>
+                          <polygon id="s7-seg-h" points="1,0 3,-2 13,-2 15,0 13,2 3,2" />
+                          <polygon id="s7-seg-v" points="0,1 2,3 2,13 0,15 -2,13 -2,3" />
+                        </defs>
+                        <g transform="translate(0 0)">
+                          <use href="#s7-seg-h" x="2" y="2" class="on" />
+                          <use href="#s7-seg-v" x="18" y="2" class="on" />
+                          <use href="#s7-seg-v" x="18" y="18" class="on" />
+                          <use href="#s7-seg-h" x="2" y="34" class="on" />
+                          <use href="#s7-seg-v" x="2" y="18" class="on" />
+                          <use href="#s7-seg-v" x="2" y="2" class="on" />
+                          <use href="#s7-seg-h" x="2" y="18" />
+                        </g>
+                        <rect class="on" x="22.5" y="32" width="4" height="4" />
+                        <g transform="translate(30 0)">
+                          <use href="#s7-seg-h" x="2" y="2" class="on" />
+                          <use href="#s7-seg-v" x="18" y="2" class="on" />
+                          <use href="#s7-seg-v" x="18" y="18" />
+                          <use href="#s7-seg-h" x="2" y="34" class="on" />
+                          <use href="#s7-seg-v" x="2" y="18" class="on" />
+                          <use href="#s7-seg-v" x="2" y="2" />
+                          <use href="#s7-seg-h" x="2" y="18" class="on" />
+                        </g>
+                        <g transform="translate(56 0)">
+                          <use href="#s7-seg-h" x="2" y="2" class="on" />
+                          <use href="#s7-seg-v" x="18" y="2" />
+                          <use href="#s7-seg-v" x="18" y="18" class="on" />
+                          <use href="#s7-seg-h" x="2" y="34" class="on" />
+                          <use href="#s7-seg-v" x="2" y="18" class="on" />
+                          <use href="#s7-seg-v" x="2" y="2" class="on" />
+                          <use href="#s7-seg-h" x="2" y="18" class="on" />
+                        </g>
+                      </svg><span class="sr-only">0.26</span><i>W</i></b><span>standby</span></p>
+                  <p><b class="s7-meter"><svg viewBox="0 0 50 36" width="50" height="36" aria-hidden="true">
+                        <g transform="translate(0 0)">
+                          <use href="#s7-seg-h" x="2" y="2" class="on" />
+                          <use href="#s7-seg-v" x="18" y="2" class="on" />
+                          <use href="#s7-seg-v" x="18" y="18" class="on" />
+                          <use href="#s7-seg-h" x="2" y="34" class="on" />
+                          <use href="#s7-seg-v" x="2" y="18" />
+                          <use href="#s7-seg-v" x="2" y="2" />
+                          <use href="#s7-seg-h" x="2" y="18" class="on" />
+                        </g>
+                        <rect class="on" x="22.5" y="32" width="4" height="4" />
+                        <g transform="translate(30 0)">
+                          <use href="#s7-seg-h" x="2" y="2" />
+                          <use href="#s7-seg-v" x="18" y="2" class="on" />
+                          <use href="#s7-seg-v" x="18" y="18" class="on" />
+                          <use href="#s7-seg-h" x="2" y="34" />
+                          <use href="#s7-seg-v" x="2" y="18" />
+                          <use href="#s7-seg-v" x="2" y="2" class="on" />
+                          <use href="#s7-seg-h" x="2" y="18" class="on" />
+                        </g>
+                      </svg><span class="sr-only">3.4</span><i>W</i></b><span>15 s AI burst</span></p>
+                </div>
+              </article>
+
+              <!-- phone → actions -->
+              <div class="s7-hop s7-hop-out" aria-hidden="true">
+                <svg viewBox="0 0 34 20">
+                  <path d="M2 10h28M22 3l8 7-8 7" />
+                </svg>
+              </div>
+
+              <!-- 4 · Actions -->
+              <section class="s7-col s7-actions" aria-label="Actions">
+                <p class="s7-step" data-reveal style="--i:7"><span>4</span>Actions</p>
+
+                <!-- presence-triggered pair: the mmWave gate is said once, for both -->
+                <div class="s7-wake" data-reveal style="--i:7">
+                  <p class="s7-wake-head">
+                    <span class="s7-wake-icon" aria-hidden="true"><svg viewBox="0 0 24 24">
+                        <circle cx="5" cy="12" r="2" />
+                        <path
+                          d="M10 7.2a6.8 6.8 0 0 1 0 9.6M14 4.4a10.8 10.8 0 0 1 0 15.2M18 1.6a14.8 14.8 0 0 1 0 20.8" />
+                      </svg></span>
+                    <span><b>LD2412 senses someone → wakes both</b><em>Camera and AI stay off in an empty room, for
+                        maximum energy saving</em></span>
+                  </p>
+                  <div class="s7-pair">
+                    <article class="s7-feat s7-sec">
+                      <h3>Security camera</h3>
+                      <p>Facial recognition on registered faces</p>
+                      <ul class="s7-uses" aria-label="AI models: YOLO26n by Ultralytics, InsightFace buffalo_s">
+                        <li><span class="s7-model-logo"><img src="assets/images/tech-ultralytics.png" alt=""
+                              width="354" height="360"></span>
+                          <p><b>YOLO26n</b><span>finds the person</span></p>
+                        </li>
+                        <li><span class="s7-model-logo"><img src="assets/images/tech-insightface.png" alt=""
+                              width="360" height="360"></span>
+                          <p><b>InsightFace buffalo_s</b><span>matches the face</span></p>
+                        </li>
+                      </ul>
+                    </article>
+                    <article class="s7-feat s7-energy">
+                      <h3>Energy optimisation</h3>
+                      <!-- the two parts it splits into, each with what reWatt does to it: the AC, and the lights and fans -->
+                      <ul class="s7-rules" aria-label="Targets">
+                        <li class="s7-rule s7-rule-on"><span class="s7-do"><span class="s7-do-ico"><svg
+                                viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                  d="M12 2.5v19M3.8 7.25l16.4 9.5M3.8 16.75l16.4-9.5M9.2 3.9 12 6l2.8-2.1M9.2 20.1 12 18l2.8 2.1M3.4 10.4l3.2.9-.4 3.4M20.6 13.6l-3.2-.9.4-3.4M3.4 13.6l3.2-.9-.4-3.4M20.6 10.4l-3.2.9.4 3.4" />
+                              </svg></span><span class="s7-do-text"><b>AC Temp</b><span>Tuned according to
+                                headcount</span></span></span></li>
+                        <li class="s7-rule s7-rule-off"><span class="s7-do"><span class="s7-do-ico"><svg
+                                viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                  d="M9.2 18.2h5.6M10.2 21h3.6M12 3a6 6 0 0 0-3.4 10.9c.6.45 1 1.15 1 1.9v.4h4.8v-.4c0-.75.4-1.45 1-1.9A6 6 0 0 0 12 3z" />
+                              </svg><svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="1.9" />
+                                <path d="M12 10.1C10.9 5.8 12.4 2.6 15 3.2c2.6.7 1.6 4.8-1.3 7.3" />
+                                <path d="M12 10.1C10.9 5.8 12.4 2.6 15 3.2c2.6.7 1.6 4.8-1.3 7.3"
+                                  transform="rotate(120 12 12)" />
+                                <path d="M12 10.1C10.9 5.8 12.4 2.6 15 3.2c2.6.7 1.6 4.8-1.3 7.3"
+                                  transform="rotate(240 12 12)" />
+                              </svg></span><span class="s7-do-text"><b>Lights &amp; Fans</b><span>Switched off when
+                                unoccupied</span></span></span></li>
+                      </ul>
+                      <ul class="s7-uses" aria-label="AI model: YOLO26n by Ultralytics">
+                        <li><span class="s7-model-logo"><img src="assets/images/tech-ultralytics.png" alt=""
+                              width="354" height="360"></span>
+                          <p><b>YOLO26n</b><span>counts heads</span></p>
+                        </li>
+                      </ul>
+                    </article>
+                  </div>
+                </div>
+
+                <!-- Fire alarm: needs no trigger, and warns in two stages -->
+                <article class="s7-fire" data-reveal style="--i:8">
+                  <div class="s7-fire-head">
+                    <h3>Fire alarm</h3>
+                    <span class="s7-always">Always on</span>
+                    <p class="s7-fire-claim">Alerts before a fire even starts</p>
+                  </div>
+                  <p class="s7-fire-lead"><b>SGP41</b> watches VOC and NOx gases</p>
+                  <ol class="s7-stages">
+                    <li class="s7-stage s7-stage-voc">
+                      <p class="s7-stage-top"><span>VOC</span><b>Earliest warning</b></p>
+                      <p class="s7-stage-why">Rises when wires overheat or gas leaks, before there is smoke</p>
+                    </li>
+                    <li class="s7-stage-arrow" aria-hidden="true"><svg viewBox="0 0 20 20">
+                        <path d="M3 10h13M11 5l5 5-5 5" />
+                      </svg></li>
+                    <li class="s7-stage s7-stage-nox">
+                      <p class="s7-stage-top"><span>NOx</span><b>Flaming</b></p>
+                      <p class="s7-stage-why">Rises when something is burning</p>
+                    </li>
+                  </ol>
+                </article>
+
+                <!-- Smart-home integration: the protocol it speaks (Matter, its logo in its own box), and a system it is certified working with -->
+                <section class="s7-out s7-matter" data-reveal style="--i:9" aria-label="Smart home integration">
+                  <span class="s7-matter-box"><img src="assets/images/matter-logo.png" alt="Matter" width="407"
+                      height="446"></span>
+                  <p class="s7-out-copy"><b>Smart home integration</b><span>Built on the ESP-Matter SDK</span></p>
+                  <!-- a smart-home system it is certified and tested working with -->
+                  <p class="s7-cert"><svg class="s7-cert-tick" viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="12" cy="12" r="11" />
+                      <path d="M7 12.5l3.2 3.2L17 9" />
+                    </svg><span class="s7-cert-copy"><span>Certified working</span><b><img class="s7-cert-logo"
+                          src="assets/images/tapo-logo.png" alt="Tapo" width="415" height="168"> Home</b></span></p>
+                </section>
+              </section>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ============ 08 · Innovation ============ -->
+        <section class="slide frame s10" data-label="Innovation"
+          aria-label="Slide 8 of 11: Why reWatt.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">08 · Innovation</p>
+            <h2 class="headline" data-reveal style="--i:1">Why reWatt</h2>
+          </header>
+
+          <div class="body">
+            <div class="s10-grid">
+
+              <!-- Left: cost stack -->
+              <div class="s10-stack" data-reveal style="--i:2">
+                <p class="s10-title">You’d normally buy</p>
+                <ul class="s10-buy">
+                  <li>
+                    <span class="s10-pic"><img src="assets/images/xiaomi-presence-sensor-pro.png" alt="" width="320"
+                        height="320"></span>
+                    <span class="s10-what">Xiaomi Human Presence Sensor Pro <em>presence sensor</em></span>
+                    <b class="s10-price">RM269</b>
+                  </li>
+                  <li>
+                    <span class="s10-pic"><img src="assets/images/xiaomi-camera-c701.png" alt="" width="320"
+                        height="320"></span>
+                    <span class="s10-what">Xiaomi Smart Motion CCTV C701 <em>security camera</em></span>
+                    <b class="s10-price">RM299</b>
+                  </li>
+                  <li>
+                    <span class="s10-pic"><img src="assets/images/xiaomi-smoke-alarm.png" alt="" width="320"
+                        height="320"></span>
+                    <span class="s10-what">Xiaomi Honeywell Smoke Alarm <em>smoke alarm</em></span>
+                    <b class="s10-price">RM129</b>
+                  </li>
+                </ul>
+                <p class="s10-total"><span>Total</span><b class="is-struck">RM697</b></p>
+                <div class="s10-bar s10-bar-them" aria-hidden="true"><i></i></div>
+
+                <p class="s10-title s10-instead">Or one reWatt</p>
+                <div class="s10-rewatt">
+                  <span class="s10-rewatt-pic"><img src="assets/images/rewatt-on-phone.png"
+                      alt="The reWatt module clipped onto an old phone" width="772" height="349"></span>
+                  <span class="s10-what"><b>reWatt</b> <em>after donating an old phone</em></span>
+                  <b class="s10-price num-accent">RM49</b>
+                  <div class="s10-bar s10-bar-us" aria-hidden="true"><i></i></div>
+                </div>
+              </div>
+
+              <!-- Right: capability matrix -->
+              <div class="s10-matrix-wrap" data-reveal style="--i:3">
+                <table class="s10-matrix">
+                  <thead>
+                    <tr>
+                      <th scope="col"><span class="sr-only">Capability</span></th>
+                      <th scope="col">Motion sensor</th>
+                      <th scope="col">Smart cam</th>
+                      <th scope="col">Smoke alarm</th>
+                      <th scope="col" class="s10-us"><img src="assets/images/rewatt-app-icon.png" alt="" width="40"
+                          height="40">reWatt</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">Senses people sitting still</th>
+                      <td><i class="no">No</i></td>
+                      <td><i class="some">Partly</i></td>
+                      <td><i class="no">No</i></td>
+                      <td class="s10-us"><i class="yes">Yes</i></td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Counts people</th>
+                      <td><i class="no">No</i></td>
+                      <td><i class="some">Partly</i></td>
+                      <td><i class="no">No</i></td>
+                      <td class="s10-us"><i class="yes">Yes</i></td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Family vs stranger</th>
+                      <td><i class="no">No</i></td>
+                      <td><i class="yes">Yes</i></td>
+                      <td><i class="no">No</i></td>
+                      <td class="s10-us"><i class="yes">Yes</i></td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Warns before smoke</th>
+                      <td><i class="no">No</i></td>
+                      <td><i class="no">No</i></td>
+                      <td><i class="no">No</i></td>
+                      <td class="s10-us"><i class="yes">Yes</i></td>
+                    </tr>
+                    <tr>
+                      <th scope="row">Smart home integration</th>
+                      <td><i class="some">Partly</i></td>
+                      <td><i class="yes">Yes</i></td>
+                      <td><i class="some">Partly</i></td>
+                      <td class="s10-us"><i class="yes">Yes</i></td>
+                    </tr>
+                  </tbody>
+                </table>
+                <p class="s10-key" aria-hidden="true"><i class="yes"></i>Yes <i class="some"></i>Partly <i
+                    class="no"></i>No</p>
+              </div>
+            </div>
+
+            <p class="s10-callout" data-reveal style="--i:4">“The innovation isn’t one sensor. It’s <span
+                class="text-accent">turning e-waste into the hardware.</span>”</p>
+          </div>
+        </section>
+
+        <!-- ============ 09 · Feasibility ============ -->
+        <section class="slide frame s8" data-label="Feasibility"
+          aria-label="Slide 9 of 11: Built. Tested. Safe by design.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">09 · Feasibility</p>
+            <h2 class="headline" data-reveal style="--i:1">Built. Tested. Safe by design.</h2>
+          </header>
+
+          <div class="body">
+            <div class="s8-grid">
+
+              <!-- Left: photo grid -->
+              <ul class="s8-photos" data-reveal style="--i:2">
+                <li class="s8-photo s8-photo-stack">
+                  <div class="s8-photo-half">
+                    <video poster="assets/images/lecture-hall-test-poster.jpg" autoplay muted loop playsinline
+                      preload="auto"
+                      aria-label="Lecture-hall test: the reWatt module mounted on a wall, then a pan across the lecture hall">
+                      <source src="assets/videos/lecture-hall-test.webm" type="video/webm">
+                      <source src="assets/videos/lecture-hall-test.mp4" type="video/mp4">
+                    </video>
+                    <img class="print-poster" src="assets/images/lecture-hall-test-poster.jpg" alt=""
+                      aria-hidden="true">
+                  </div>
+                  <div class="s8-photo-half">
+                    <video poster="assets/images/lecture-hall-prototype-poster.jpg" autoplay muted loop playsinline
+                      preload="auto"
+                      aria-label="Lecture-hall test: the reWatt prototype on the lecturer's desk, then a pan across the lecture hall">
+                      <source src="assets/videos/lecture-hall-prototype.webm" type="video/webm">
+                      <source src="assets/videos/lecture-hall-prototype.mp4" type="video/mp4">
+                    </video>
+                    <img class="print-poster" src="assets/images/lecture-hall-prototype-poster.jpg" alt=""
+                      aria-hidden="true">
+                  </div>
+                  <span class="s8-cap">Lecture-hall test</span>
+                </li>
+                <li class="s8-photo s8-photo-stack">
+                  <div class="s8-photo-half">
+                    <img src="assets/images/facility-staff-wide.jpg"
+                      alt="A facility staff member holding the reWatt prototype beside an electrical distribution board"
+                      width="720" height="434">
+                  </div>
+                  <div class="s8-photo-half">
+                    <img src="assets/images/support-form-signed.jpg"
+                      alt="The team with a facility staff member holding a signed project support form and the reWatt prototype"
+                      width="720" height="434">
+                  </div>
+                  <span class="s8-cap">Facility staff</span>
+                </li>
+                <li class="s8-photo s8-docs">
+                  <ul class="s8-docs-grid">
+                    <li><img src="assets/images/endorsement-1.jpg"
+                        alt="Project support form signed by Prof Ir Dr Nahrizul Adib Kadri, Universiti Malaya"
+                        width="420" height="472"></li>
+                    <li><img src="assets/images/endorsement-2.jpg"
+                        alt="Executive summary signed by Ts. Mohd Adiel Azhar bin Harun, Universiti Malaya" width="420"
+                        height="472"></li>
+                    <li><img src="assets/images/endorsement-3.jpg"
+                        alt="Project support form signed by Muhammad Daniel, Universiti Malaya" width="420"
+                        height="472"></li>
+                    <li><img src="assets/images/endorsement-4.jpg"
+                        alt="Project support form signed by Azry Nizam B. Wahid, Faculty of Education, Universiti Malaya"
+                        width="420" height="472"></li>
+                  </ul>
+                  <span class="s8-cap">Letter of Endorsement</span>
+                </li>
+                <li class="s8-photo s8-photo-pair">
+                  <img src="assets/images/rewatt-on-phone.png"
+                    alt="The reWatt prototype: the module clipped onto an old phone" width="772" height="349">
+                  <img src="assets/images/rewatt-inside-landscape.png"
+                    alt="The open reWatt module: radar, sensors, controller and cabling" width="470" height="293">
+                  <span class="s8-cap">Prototype &amp; teardown</span>
+                </li>
+              </ul>
+
+              <!-- Right: proof, cost, safety, battery care -->
+              <div class="s8-blocks">
+                <section class="s8-block s8-proof" data-reveal style="--i:3" aria-label="Proof">
+                  <h3><span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24">
+                        <path
+                          d="M12 2.8l2.3 1.7 2.8-.1.9 2.7 2.3 1.6-.9 2.7.9 2.7-2.3 1.6-.9 2.7-2.8-.1L12 21.2l-2.3-1.7-2.8.1-.9-2.7-2.3-1.6.9-2.7-.9-2.7 2.3-1.6.9-2.7 2.8.1z" />
+                        <path d="M8.8 12.2l2.2 2.2 4.2-4.4" />
+                      </svg></span>Proof</h3>
+                  <!-- Left: who referred and endorsed it; right: what was tested -->
+                  <div class="s8-proof-cols">
+                    <ul class="s8-list">
+                      <li>Referred by a UM expert to <b>MAREA</b></li>
+                      <li>Endorsed by
+                        <ul class="s8-parties">
+                          <li><b>10 UM experts</b></li>
+                          <li><b>Office of the Chief Facility Officer (JPPHB)</b> for module safety</li>
+                          <li><b>Office of the Deputy Vice-Chancellor (Development)</b></li>
+                        </ul>
+                      </li>
+                    </ul>
+                    <ul class="s8-list s8-tested">
+                      <li>Tested at UM: <b>8 rooms, 4 faculties</b></li>
+                      <li>Headcount accuracy <b>89%</b></li>
+                    </ul>
+                  </div>
+                  <!-- the headline result, a sale tag hung over the box's top-right corner: the bill on slate
+                       (the map pins' colour), the cut on SDP orange-red, split by a perforation, a gold string through its hole -->
+                  <p class="s8-tag" aria-label="Energy bill cut 42%">
+                    <svg viewBox="0 0 340 130" aria-hidden="true">
+                      <defs>
+                        <clipPath id="s8-tag-shape"><path d="M44 8 H322 Q334 8 334 20 V110 Q334 122 322 122 H44 L6 65 Z" /></clipPath>
+                        <linearGradient id="s8-tag-red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A5751" /><stop offset="1" stop-color="#2F3833" /></linearGradient>
+                        <linearGradient id="s8-tag-green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F38220" /><stop offset="0.55" stop-color="#E3401E" /><stop offset="1" stop-color="#D51A21" /></linearGradient>
+                      </defs>
+                      <g clip-path="url(#s8-tag-shape)">
+                        <rect x="0" y="0" width="152" height="130" fill="url(#s8-tag-red)" />
+                        <rect x="152" y="0" width="188" height="130" fill="url(#s8-tag-green)" />
+                      </g>
+                      <path d="M152 14 V116" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="2.5" stroke-dasharray="5 6" />
+                      <circle cx="34" cy="65" r="8" fill="#FFFFFF" stroke="#E8B931" stroke-width="2.5" />
+                      <path class="s8-tag-string" d="M34 65 C 14 40, 8 4, 40 -26" />
+                      <text x="98" y="58" text-anchor="middle" class="s8-tag-k">ENERGY</text>
+                      <text x="98" y="86" text-anchor="middle" class="s8-tag-k">BILL</text>
+                      <text x="244" y="88" text-anchor="middle" class="s8-tag-v">−42%</text>
+                    </svg>
+                  </p>
+                </section>
+
+                <div class="s8-row">
+                  <section class="s8-block s8-cost" data-reveal style="--i:4" aria-label="Cost, bill of materials">
+                    <h3><span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24">
+                          <rect x="4" y="3.5" width="16" height="17" rx="2.4" />
+                          <path d="M8 8h8M8 12h8M8 16h5" />
+                        </svg></span>Cost (BOM)</h3>
+                    <table class="s8-bom">
+                      <thead>
+                        <tr>
+                          <th scope="col">Part</th>
+                          <th scope="col">RM</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>Seeed XIAO ESP32-C6</td>
+                          <td>13.00</td>
+                        </tr>
+                        <tr>
+                          <td>Hi-Link LD2412 mmWave</td>
+                          <td>9.00</td>
+                        </tr>
+                        <tr>
+                          <td>SHT31</td>
+                          <td>3.00</td>
+                        </tr>
+                        <tr>
+                          <td>SGP41</td>
+                          <td>3.00</td>
+                        </tr>
+                        <tr>
+                          <td>Cables + 3D-printed case</td>
+                          <td>14.00</td>
+                        </tr>
+                      </tbody>
+                      <tfoot>
+                        <tr>
+                          <th scope="row">Total</th>
+                          <td class="s8-total"><span>42.00</span></td>
+                        </tr>
+                      </tfoot>
+                    </table>
+                  </section>
+
+                  <div class="s8-stack">
+                    <section class="s8-block s8-safety" data-reveal style="--i:5" aria-label="Safety and privacy">
+                      <h3><span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24">
+                            <rect x="5" y="10.5" width="14" height="10" rx="2.4" />
+                            <path d="M8.2 10.5V7.8a3.8 3.8 0 0 1 7.6 0v2.7" />
+                            <path d="M12 14.4v2.4" />
+                          </svg></span>Safety &amp; privacy</h3>
+                      <ul class="s8-list">
+                        <li><span><b>Never</b> switches off an occupied room</span></li>
+                        <li><span>Manual override, always</span></li>
+                        <li><span>Faces and images <b>stay on the phone</b> (PDPA)</span></li>
+                        <li><span><b>Data wipe</b>, QA and QC on every phone</span></li>
+                      </ul>
+                    </section>
+
+                    <section class="s8-block s8-battery" data-reveal style="--i:6" aria-label="Battery care">
+                      <h3><span class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24">
+                            <rect x="2.8" y="7" width="16.4" height="10" rx="2.4" />
+                            <path d="M21.2 10.6v2.8" />
+                            <path d="m11.6 9-2.2 3.2h3.2L10.4 15" />
+                          </svg></span>Battery care</h3>
+                      <div class="s8-gauge" role="img"
+                        aria-label="The phone charges below 40% and stops at 60%, so its battery stays between 40 and 60 percent">
+                        <!-- A still picture of the rule: below 40% it charges (tinted), 40–60% is the band it
+                             holds (solid), above 60% it does not charge (empty) -->
+                        <div class="s8-gauge-track"><span class="s8-gauge-low" aria-hidden="true"></span><span
+                            class="s8-gauge-band"></span></div>
+                        <div class="s8-gauge-ticks" aria-hidden="true"><span class="s8-gauge-state s8-state-on"
+                            style="left:20%">Charging</span><span style="left:40%">40%</span><span
+                            style="left:60%">60%</span><span class="s8-gauge-state s8-state-off" style="left:80%">Not
+                            charging</span></div>
+                      </div>
+                      <p class="s8-battery-rule">Charges below <b>40%</b>, stops at <b>60%</b></p>
+                      <p class="s8-battery-how">Battery % read over ADB; the ESP32-C6 switches charging with a MOSFET
+                      </p>
+                    </section>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ 10 · Real feedback: what UM said, straight from the signed letters ============ -->
+        <section class="slide frame fb" data-label="Real feedback"
+          aria-label="Slide 10 of 11: Real User, Real Feedback. Very reasonable and doable, from Prof. Ir. Dr. Nahrizul Adib Kadri, Director, Penerbit UM. Connect it to smart switches to reduce reliance on facility staff, from Ts. Mohd Adiel Azhar bin Harun, Head of New Technology, UM; we built it: auto switch-off via smart plugs. A brilliant idea that can help reduce the e-waste problem, from Muhammad Daniel, Research Assistant, UM Sustainable Development Centre. UM Development Office: interested in rolling reWatt out to UM public areas. The Chief Facility Office endorsed our module's safety. Battery Care System: Charges below 40%, stops at 60%.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">10 · User Feedback</p>
+            <h2 class="headline" data-reveal style="--i:1">Real User, Real Feedback</h2>
+          </header>
+
+          <div class="fb-cols">
+            <figure class="fb-col" style="--n:0">
+              <div class="fb-paper" style="--tilt:-1.6deg"><span class="fb-tape" aria-hidden="true"></span><div class="fb-sheet"><img src="assets/images/appendix-endorsement-1.jpg" alt="Prof. Ir. Dr. Nahrizul Adib Kadri's signed support form, with his comment highlighted" width="724" height="1024" style="left:-121px; top:-862px; width:1122px"><span class="fb-mark" style="--m:0; left:288px; top:202px; width:236px; height:34px"></span></div></div>
+              <blockquote class="fb-quote">Very reasonable and doable.</blockquote>
+              <figcaption class="fb-who"><b>Prof. Ir. Dr. Nahrizul Adib Kadri</b><span>Director, Penerbit UM</span></figcaption>
+            </figure>
+
+            <figure class="fb-col" style="--n:1">
+              <div class="fb-paper" style="--tilt:1.1deg"><span class="fb-tape" aria-hidden="true"></span><div class="fb-sheet"><img src="assets/images/appendix-endorsement-2.jpg" alt="Ts. Mohd Adiel Azhar bin Harun's signed executive summary, with his comment highlighted" width="724" height="1024" style="left:-55px; top:-634px; width:760px"><span class="fb-mark" style="--m:0; left:6px; top:129px; width:470px; height:17px"></span><span class="fb-mark" style="--m:1; left:6px; top:147px; width:523px; height:17px"></span><span class="fb-mark" style="--m:2; left:6px; top:165px; width:233px; height:16px"></span></div></div>
+              <blockquote class="fb-quote">Connect it to smart switches to reduce reliance on facility staff.</blockquote>
+              <figcaption class="fb-who"><b>Ts. Mohd Adiel Azhar bin Harun</b><span>Head of New Technology, UM</span></figcaption>
+              <p class="fb-built"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg><span><b>We built it:</b> auto switch-off via smart plugs</span></p>
+            </figure>
+
+            <figure class="fb-col" style="--n:2">
+              <div class="fb-paper" style="--tilt:-0.8deg"><span class="fb-tape" aria-hidden="true"></span><div class="fb-sheet"><img src="assets/images/appendix-endorsement-3.jpg" alt="Muhammad Daniel's signed support form, with his handwritten comment highlighted" width="724" height="1024" style="left:-110px; top:-560px; width:767px"><span class="fb-mark" style="--m:0; left:47px; top:121px; width:492px; height:40px"></span><span class="fb-mark" style="--m:1; left:47px; top:161px; width:172px; height:30px"></span></div></div>
+              <blockquote class="fb-quote">A brilliant idea that can help reduce the e-waste problem.</blockquote>
+              <figcaption class="fb-who"><b>Muhammad Daniel</b><span>Research Assistant, UM Sustainable Development Centre</span></figcaption>
+            </figure>
+          </div>
+
+          <div class="fb-orgs">
+            <p class="fb-office">
+              <img class="fb-office-pic" src="assets/images/um-development-office.jpg" alt="Galeri UM ZWC, Universiti Malaya" width="960" height="888">
+              <span><b>UM Development Office:</b> interested in rolling reWatt out to UM public areas</span>
+            </p>
+            <p class="fb-office fb-safety">
+              <span class="fb-crest"><img src="assets/images/um-crest.png" alt="Universiti Malaya crest" width="491" height="587"></span>
+              <span class="fb-cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="fb-safety-txt"><b>The Chief Facility Office</b> endorsed our module&rsquo;s safety
+                <span class="fb-bcs">
+                  <span class="fb-bcs-head">Battery Care System:</span>
+                  <span class="fb-bcs-bar" aria-hidden="true"><i class="fb-bcs-low"></i><i class="fb-bcs-mid"></i></span>
+                  <span class="fb-bcs-tags" aria-hidden="true"><i class="is-on" style="--x:20%">Charging</i><i style="--x:40%">40%</i><i style="--x:60%">60%</i><i class="is-off" style="--x:80%">Not charging</i></span>
+                  <span class="fb-bcs-note">Charges below <b>40%</b>, stops at <b>60%</b></span>
+                </span>
+              </span>
+            </p>
+          </div>
+        </section>
+
+        <!-- ============ 11 · Impact on one campus ============ -->
+        <section class="slide frame imp" data-label="Impact"
+          aria-label="Slide 11 of 11: Impact. Revolutionize recycling e-waste. Old phones are burned to ashes; with a reWatt module, one goes to work in each lecture hall instead. Each lecture hall saves up to RM4,900 a year in electricity and avoids about 8.3 tonnes of CO2e a year. One old phone per hall, from a student's drawer, kept out of the fire. 3-in-1 safety: fire, theft and energy in one module. One campus, 100 lecture halls and labs: about 1.1 million kWh, 830 tonnes of CO2e and RM490,000 saved a year, and 100 old phones reused.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <!-- One picture, left to right, with no hard edge: the e-waste dump (and the phones stacked for it)
+               fades into the campus from above. The phone with its module sits where they meet -->
+          <div class="imp-bg" aria-hidden="true">
+            <img class="imp-campus" src="assets/images/impact-campus.jpg" alt="" width="1920" height="1080">
+            <img class="imp-dump" src="assets/images/impact-dump.jpg" alt="" width="1600" height="900">
+            <img class="imp-phones" src="assets/images/impact-phones.jpg" alt="" width="1200" height="758">
+            <span class="imp-shade"></span>
+            <span class="imp-shade-right"></span>
+          </div>
+
+          <p class="kicker imp-kicker">11 · Impact</p>
+          <h2 class="imp-title"><em>Revolutionize</em><br>recycling e-waste</h2>
+
+
+          <div class="imp-hero" aria-hidden="true">
+            <span class="imp-glow"></span>
+            <img src="assets/images/im-phone.png" alt="" width="747" height="323">
+          </div>
+
+          <ul class="imp-tiles">
+            <li>
+              <p class="imp-k">Save money</p>
+              <p class="imp-big"><small>up to</small> RM4,900</p>
+              <p class="imp-small">a year off each lecture hall&rsquo;s bill</p>
+            </li>
+            <li>
+              <p class="imp-k">Cut carbon</p>
+              <p class="imp-big">&asymp; 8.3 t</p>
+              <p class="imp-small">CO₂e avoided a year, per hall</p>
+            </li>
+            <li>
+              <p class="imp-k">Reuse e-waste</p>
+              <p class="imp-big">1 old phone</p>
+              <p class="imp-small">per hall, out of a drawer, not the fire</p>
+            </li>
+          </ul>
+
+          <div class="imp-band">
+            <p class="imp-band-k">One campus<br><span>100 lecture halls and labs, a year</span></p>
+            <ul class="imp-band-figs">
+              <li><b>1.1M</b><span>kWh saved</span></li>
+              <li><b>830 t</b><span>CO₂e avoided</span></li>
+              <li><b>RM490k</b><span>off the bill</span></li>
+              <li><b>100</b><span>old phones reused</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- ============ Appendix · Appendix divider ============ -->
+        <section class="slide frame sa-divider" data-label="Appendix" aria-label="Appendix">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+
+          <div class="body">
+            <h2 class="sa-divider-title" data-reveal style="--i:0"><span>Appendix</span></h2>
+          </div>
+        </section>
+
+        <!-- ============ A1 · Appendix: The empty lecture hall, on camera ============ -->
+        <section class="slide frame sa eh" data-label="A1 · Empty lecture hall"
+          aria-label="Appendix A1: The empty lecture hall. A video walk through a lecture hall with nobody inside: the air conditioners are running and every light is on. Lecture halls are often left like this, and up to 35% of their energy can be saved by switching off when the hall empties.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">A1 · Appendix</p>
+            <h2 class="headline" data-reveal style="--i:1">Nobody inside. Everything on.</h2>
+          </header>
+
+          <!-- Left: the video as a live feed, flagged with the three things that are wrong.
+               Right: the same three, spelled out; then what switching off saves; then reWatt. -->
+          <div class="eh-stage">
+            <figure class="eh-feed" data-reveal style="--i:2">
+              <div class="sa-media eh-media">
+                <video poster="assets/images/empty-lecture-hall-poster.jpg" autoplay muted loop playsinline
+                  controls preload="auto"
+                  aria-label="A walk through an empty lecture hall on campus: the air conditioners running and every light on">
+                  <source src="assets/videos/empty-lecture-hall.webm" type="video/webm">
+                  <source src="assets/videos/empty-lecture-hall.mp4" type="video/mp4">
+                </video>
+                <img class="print-poster" src="assets/images/empty-lecture-hall-poster.jpg" alt=""
+                  aria-hidden="true">
+                <span class="eh-live" aria-hidden="true"></span>
+                <span class="eh-flags" aria-hidden="true">
+                  <i class="eh-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5" /></svg></i>
+                  <i class="eh-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z" /></svg></i>
+                  <i class="eh-flag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM5 20c.8-3.5 3.6-5.5 7-5.5s6.2 2 7 5.5M3.5 3.5l17 17" /></svg></i>
+                </span>
+              </div>
+              <figcaption><span class="sa-num">A1.1</span><span class="sa-cap"><b>An empty lecture hall on
+                    campus</b><span>Unmute for the walkthrough</span></span></figcaption>
+            </figure>
+
+            <section class="eh-notes" aria-label="What the video shows">
+              <ol class="eh-list">
+                <li data-reveal style="--i:3"><i class="eh-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5" /></svg></i><b>AC running</b><span>Every unit on, cooling empty seats</span></li>
+                <li data-reveal style="--i:4"><i class="eh-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z" /></svg></i><b>Lights on</b><span>The whole ceiling lit, front to back</span></li>
+                <li data-reveal style="--i:5"><i class="eh-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM5 20c.8-3.5 3.6-5.5 7-5.5s6.2 2 7 5.5M3.5 3.5l17 17" /></svg></i><b>Nobody inside</b><span>No class, no one to switch them off</span></li>
+              </ol>
+              <div class="eh-answer" data-reveal style="--i:6">
+                <p class="eh-fig"><b>35%</b><span>of a lecture hall&rsquo;s AC and
+                  lighting energy saved when it switches off as the hall empties</span></p>
+                <p class="eh-turn"><img class="eh-logo" src="assets/images/rewatt-app-icon.png" alt="" width="40" height="40"><span>reWatt sees the hall is empty, and turns it off.</span></p>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <!-- ============ A2 · Environmental Impact: from the fire to the seedling, and what each reWatt gives ============ -->
+        <section class="slide frame im" data-label="A2 · Environmental Impact"
+          aria-label="Appendix A2: Environmental Impact. Revolutionize recycling e-waste: every reWatt module prevents a phone burnt in Ghana. reWatt benefits the planet and the people. Planet cannot be separated from the people. Reduce CO2: about 8.3 tonnes of CO2e a year per campus building. Reduce e-waste: 1,000+ phones reused per campus. Save money: about RM5,000 electricity bill saved a year per campus building. Fire safety: half the risk of dying in a fire with working smoke alarms. Reduce theft: 2 in 3 burglars surveyed said a visible camera keeps them out.">
+          <!-- One picture, left to right, dim to bright (im-scene.jpg): a man burning e-waste at the dump,
+               everything grey and dim but the fire, crossing through its smoke into a seedling held in soil,
+               green and bright. Both sink into a dark foot for the words. The main impact stands large over
+               the burning, top left; the other five sit in the foot -->
+          <img class="im-bg" src="assets/images/im-scene.jpg" alt="" width="1920" height="1080" aria-hidden="true">
+          <span class="im-shade" aria-hidden="true"></span>
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+
+          <p class="kicker im-kicker">A2 · Environmental Impact</p>
+
+          <!-- The main impact, large, over the burning: the claim first, then what it takes -->
+          <div class="im-lead">
+            <h3><span class="im-n">01</span>Revolutionize recycling e-waste</h3>
+            <p class="im-lead-fig"><b>Every reWatt module prevents<br>a phone burnt in Ghana</b><br><span>reWatt
+                benefits <strong>the planet and the people</strong></span></p>
+          </div>
+
+          <div class="im-foot">
+            <h2 class="im-title">Planet cannot be separated from the people.</h2>
+            <ol class="im-list" start="2">
+              <li class="im-item">
+                <h3><span class="im-n">02</span>Reduce CO₂</h3>
+                <p class="im-fig"><b>≈ 8.3 t</b> <span>CO₂e a year,<br>per campus building</span></p>
+              </li>
+              <li class="im-item">
+                <h3><span class="im-n">03</span>Reduce e-waste</h3>
+                <p class="im-fig"><b>1,000+</b> <span>phones reused<br>per campus</span></p>
+              </li>
+              <li class="im-item">
+                <h3><span class="im-n">04</span>Save money</h3>
+                <p class="im-fig"><b>≈ RM5k</b> <span>electricity bill saved a<br>year, per campus building</span></p>
+              </li>
+              <li class="im-item">
+                <h3><span class="im-n">05</span>Fire safety</h3>
+                <p class="im-fig"><b>½ the risk</b> <span>of dying in a fire with<br>working smoke alarms</span></p>
+              </li>
+              <li class="im-item">
+                <h3><span class="im-n">06</span>Reduce theft</h3>
+                <p class="im-fig"><b>2 in 3</b> <span>burglars surveyed: a visible<br>camera keeps them out</span></p>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- ============ A3 · The phone: why old phones gather dust ============ -->
+        <section class="slide frame a6" data-label="A3 · The phone"
+          aria-label="Appendix A3: The module is there. How about the phone? Old phones gather dust at home.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">A3 · Appendix</p>
+            <h2 class="headline" data-reveal style="--i:1">The module is there. How about the phone?</h2>
+          </header>
+
+          <div class="body">
+            <div class="a6-grid">
+
+              <!-- Left: the phone is already in the drawer -->
+              <article class="a6-drawer" data-reveal style="--i:2">
+                <p class="a6-label">Already at home, gathering dust</p>
+                <figure class="a6-photo">
+                  <img src="assets/images/old-phones-drawer.jpg"
+                    alt="A pile of old smartphones lying in a drawer, screens dark" width="1280" height="717">
+                </figure>
+              </article>
+
+              <!-- Right: why it stays there -->
+              <section class="a6-why" aria-label="Why old phones stay in the drawer">
+                <p class="a6-label" data-reveal style="--i:3">Why does it stay there?</p>
+
+                <article class="a6-reason a6-trend" data-reveal style="--i:3">
+                  <span class="a6-num">1</span>
+                  <div class="a6-trend-copy">
+                    <h3>A new phone every year</h3>
+                    <p><b>iPhone 18 Pro Max</b> arrives. Last year’s phone goes in the drawer.</p>
+                  </div>
+                  <img class="a6-iphone" src="assets/images/iphone-18-pro-max.jpg"
+                    alt="iPhone 18 Pro and iPhone 18 Pro Max in burgundy, front and back" width="653" height="915">
+                </article>
+
+                <article class="a6-reason a6-value" data-reveal style="--i:4">
+                  <span class="a6-num">2</span>
+                  <h3>Still works, but worth little</h3>
+                  <p>No one buys it. <b>reWatt reuses it</b>, or takes it as a RM49 trade-in.</p>
+                </article>
+
+                <article class="a6-reason a6-recycle" data-reveal style="--i:5">
+                  <div class="a6-recycle-copy">
+                    <span class="a6-num">3</span>
+                    <h3>Recycling can’t be trusted</h3>
+                    <p>Apple’s own recycler allegedly resold phones it was paid to destroy.</p>
+                    <svg class="a6-sue" viewBox="0 0 560 104" role="img"
+                      aria-label="Apple points at its recycler, Geep, and sues">
+                      <!-- Apple -->
+                      <g transform="translate(28 14) scale(3.1)">
+                        <path class="a6-sue-apple"
+                          d="M8.286 7.008c-3.216 0 -4.286 3.23 -4.286 5.92c0 3.229 2.143 8.072 4.286 8.072c1.165 -.05 1.799 -.538 3.214 -.538c1.406 0 1.607 .538 3.214 .538s4.286 -3.229 4.286 -5.381c-.03 -.011 -2.649 -.434 -2.679 -3.23c-.02 -2.335 2.589 -3.179 2.679 -3.228c-1.096 -1.61 -3.162 -2.075 -3.75 -2.153c-1.535 -.153 -3.032 .915 -3.75 .915c-.729 0 -1.822 -.836 -3.214 -.915z" />
+                        <path class="a6-sue-leaf" d="M12 4a2 2 0 0 0 2 -2a2 2 0 0 0 -2 2" />
+                      </g>
+                      <!-- the arrow -->
+                      <path class="a6-sue-arrow" d="M112 56 C 140 40, 160 40, 186 52" />
+                      <path class="a6-sue-arrow" d="M176 42 L 188 53 L 174 60" />
+                      <!-- one figure points, the other is accused -->
+                      <g class="a6-sue-who">
+                        <circle cx="232" cy="26" r="11" />
+                        <path d="M232 37 V 72 M232 72 L 220 96 M232 72 L 244 96 M232 46 L 276 44 M232 48 L 218 62" />
+                        <circle cx="328" cy="26" r="11" />
+                        <path d="M328 37 V 72 M328 72 L 316 96 M328 72 L 340 96 M328 46 L 312 32 M328 46 L 344 32" />
+                      </g>
+                      <path class="a6-sue-lines" d="M282 32 L 292 24 M284 44 L 297 44 M282 56 L 292 64" />
+                      <!-- ! -->
+                      <path class="a6-sue-bang" d="M368 16 L 372 58" />
+                      <circle class="a6-sue-dot" cx="373" cy="74" r="5.5" />
+                      <!-- Geep -->
+                      <image href="assets/images/geep-logo.png" x="408" y="0" width="104" height="104" />
+                    </svg>
+                    <p class="a6-trip"><span class="a6-trip-ico" aria-hidden="true"><svg viewBox="0 0 24 24">
+                          <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" />
+                          <circle cx="12" cy="10" r="2.4" />
+                        </svg></span><span>Hard to recycle, so e-waste often ends up in places like Ghana.</span></p>
+                    <ol class="a6-timeline" aria-label="What happened">
+                      <li><b>2015–17</b><span>Sent to shred</span></li>
+                      <li><b>2017–18</b><span>Found resold</span></li>
+                      <li><b>2020</b><span>Apple sues, <strong>CA$31M</strong></span></li>
+                    </ol>
+                  </div>
+
+                  <!-- the news, as a clipping taped to the card -->
+                  <div class="a6-clip-wrap">
+                    <figure class="a6-clip">
+                      <img src="assets/images/news-apple-sues-recycler.jpg"
+                        alt="News clipping: Apple Sues Former Recycling Partner Over Alleged Reselling. A complex conflict in an even more complex industry. By Tobias Carroll, October 5, 2020. Photo of discarded mobile phones and keyboards at a recycling centre in Yongin, south of Seoul."
+                        width="824" height="822">
+                      <svg class="a6-mark" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                        <path pathLength="1" d="M3.5 16.4 C 14 15.2, 26 16.8, 40 15.6" />
+                      </svg>
+                      <figcaption>InsideHook · 5 Oct 2020</figcaption>
+                    </figure>
+                    <span class="a6-tape a6-tape-l" aria-hidden="true"></span>
+                    <span class="a6-tape a6-tape-r" aria-hidden="true"></span>
+                    <p class="a6-sticky"><b>~100,000</b> allegedly resold</p>
+                  </div>
+                </article>
+              </section>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ A4 · The phone loop, with a collection partner ============ -->
+        <section class="slide frame a8" data-label="A4 · The phone loop"
+          aria-label="Appendix A4: A steady flow of phones, with a trusted partner.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">A4 · Appendix</p>
+            <h2 class="headline" data-reveal style="--i:1">A steady flow of phones, with a trusted partner.</h2>
+          </header>
+
+          <div class="body">
+            <div class="a8-grid">
+
+              <!-- Left: the five-step loop -->
+              <div class="a8-loop" role="img"
+                aria-label="A loop of five steps: residents have old phones; reWatt refurbishes them, with a data wipe, QA and the module fitted; a security check to PDPA; the phones go back out; the dashboard tracks every phone.">
+                <svg class="a8-ring" viewBox="0 0 900 620" aria-hidden="true">
+                  <defs>
+                    <marker id="a8-head" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7"
+                      orient="auto-start-reverse">
+                      <path d="M1 1.5 8 5 1 8.5" fill="none" stroke="#0A9F45" stroke-width="1.8" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    </marker>
+                  </defs>
+                  <path class="a8-arc" pathLength="1" marker-end="url(#a8-head)"
+                    d="M 583.5 99.6 A 322 240 0 0 1 707.2 173.6" />
+                  <path class="a8-arc" pathLength="1" marker-end="url(#a8-head)"
+                    d="M 772.0 315.9 A 322 240 0 0 1 726.0 441.6" />
+                  <path class="a8-arc" pathLength="1" marker-end="url(#a8-head)"
+                    d="M 505.9 554.4 A 322 240 0 0 1 394.1 554.4" />
+                  <path class="a8-arc" pathLength="1" marker-end="url(#a8-head)"
+                    d="M 174.0 441.6 A 322 240 0 0 1 128.0 315.9" />
+                  <path class="a8-arc" pathLength="1" marker-end="url(#a8-head)"
+                    d="M 192.8 173.6 A 322 240 0 0 1 316.5 99.6" />
+                </svg>
+
+                <div class="a8-hub" data-reveal style="--i:2"><span>reWatt nodes in public spaces</span></div>
+
+                <article class="a8-node a8-n1" data-reveal style="--i:3">
+                  <span class="a8-num">1</span>
+                  <h3>Residents have old phones</h3>
+                </article>
+                <article class="a8-node a8-n2" data-reveal style="--i:4">
+                  <span class="a8-num">2</span>
+                  <h3>reWatt refurbishes them</h3>
+                  <p>data wipe, QA, module fitted</p>
+                </article>
+                <article class="a8-node a8-n3" data-reveal style="--i:5">
+                  <span class="a8-num">3</span>
+                  <h3>Security check</h3>
+                  <p>to PDPA standards</p>
+                </article>
+                <article class="a8-node a8-n4" data-reveal style="--i:6">
+                  <span class="a8-num">4</span>
+                  <h3>Phones go back out</h3>
+                </article>
+                <article class="a8-node a8-n5" data-reveal style="--i:7">
+                  <span class="a8-num">5</span>
+                  <h3>Dashboard tracks every phone</h3>
+                </article>
+              </div>
+
+              <!-- Right: the collection partner -->
+              <section class="a8-partner" data-reveal style="--i:8"
+                aria-label="Collaboration with an old-smartphone collection company">
+                <!-- the partnership lockup -->
+                <div class="a8-lockup">
+                  <p class="a8-tag">Proposed partner</p>
+                  <div class="a8-lockup-row">
+                    <img class="a8-lock-rewatt" src="assets/images/rewatt-app-icon.png" alt="reWatt" width="512"
+                      height="512">
+                    <span class="a8-x" aria-hidden="true">×</span>
+                    <img class="a8-lock-partner" src="assets/images/partner-techwaste-recycling.png"
+                      alt="TechWaste Recycling" width="406" height="236">
+                  </div>
+                </div>
+                <div class="a8-partner-body">
+                  <h3>Collaborate with an old&#8209;smartphone collection company</h3>
+                  <ol class="a8-points">
+                    <li><span class="a8-pnum">01</span>
+                      <p><b>A steady flow of phones</b><span>for reWatt nodes in public spaces</span></p>
+                    </li>
+                    <li><span class="a8-pnum">02</span>
+                      <p><b>Reputable names in the industry</b><span>such as TechWaste Recycling</span></p>
+                    </li>
+                    <li><span class="a8-pnum">03</span>
+                      <p><b>A positive impact on the environment</b><span>getting the most out of e-waste</span></p>
+                    </li>
+                  </ol>
+                </div>
+              </section>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ A5 · Quality standards: collect, repair, sell ============ -->
+        <section class="slide frame qa" data-label="A5 · Quality standards"
+          aria-label="Appendix A5: Every phone is checked on the way in and on the way out.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">A5 · Appendix</p>
+            <h2 class="headline" data-reveal style="--i:1">Every phone is checked on the way in and on the way out.</h2>
+          </header>
+
+          <div class="body">
+            <ol class="qa-flow" aria-label="Quality standards in three steps: collect, repair, sell">
+
+              <!-- 1 · Collect: QC on arrival -->
+              <li class="qa-card qa-collect" data-reveal style="--i:2">
+                <figure class="qa-media">
+                  <img src="assets/images/old-phones-drawer.jpg"
+                    alt="A pile of old smartphones lying in a drawer, screens dark" width="1280" height="717">
+                  <figcaption class="qa-chip">From residents’ drawers</figcaption>
+                </figure>
+                <div class="qa-main">
+                  <div class="qa-head">
+                    <span class="qa-step">1</span>
+                    <div>
+                      <p class="qa-tag">QC · on arrival</p>
+                      <h3>Collect</h3>
+                    </div>
+                  </div>
+                  <p class="qa-lede">Accepted only if <b>all three</b> pass.</p>
+                  <ul class="qa-list">
+                    <li><span class="qa-ico" aria-hidden="true"><svg viewBox="0 0 24 24">
+                          <rect x="6" y="6" width="12" height="12" rx="2" />
+                          <rect x="9.5" y="9.5" width="5" height="5" rx="1" />
+                          <path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3" />
+                        </svg></span><b>Working CPU</b><span class="qa-ok" aria-hidden="true"></span></li>
+                    <li><span class="qa-ico" aria-hidden="true"><svg viewBox="0 0 24 24">
+                          <ellipse cx="12" cy="6" rx="7" ry="2.8" />
+                          <path d="M5 6v12c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6M5 12c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8" />
+                        </svg></span><b>Uncorrupted storage</b><span class="qa-ok" aria-hidden="true"></span></li>
+                    <li><span class="qa-ico" aria-hidden="true"><svg viewBox="0 0 24 24">
+                          <path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.6 16a5 5 0 0 1 6.8 0" />
+                          <circle cx="12" cy="19.2" r="1.1" />
+                        </svg></span><b>Wi&#8209;Fi connects</b><span class="qa-ok" aria-hidden="true"></span></li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="qa-arrow" aria-hidden="true" data-reveal="fade" style="--i:3"><svg viewBox="0 0 48 48">
+                  <path d="M8 24h30M28 13l11 11-11 11" />
+                </svg></li>
+
+              <!-- 2 · Repair: only what stops it working -->
+              <li class="qa-card qa-repair" data-reveal style="--i:3">
+                <figure class="qa-media qa-photo">
+                  <img src="assets/images/phone-repair.jpg"
+                    alt="An opened iPhone on a blue repair mat, with a screwdriver and its removed battery" width="1200"
+                    height="800">
+                  <figcaption class="qa-chip">Battery and screen only</figcaption>
+                </figure>
+                <div class="qa-main">
+                  <div class="qa-head">
+                    <span class="qa-step">2</span>
+                    <div>
+                      <p class="qa-tag">Repair · only what matters</p>
+                      <h3>Repair</h3>
+                    </div>
+                  </div>
+                  <p class="qa-lede">Function first, <b>not looks</b>.</p>
+                  <ul class="qa-list qa-rules">
+                    <li>
+                      <span class="qa-ico" aria-hidden="true"><svg viewBox="0 0 24 24">
+                          <rect x="2.5" y="7" width="17" height="10" rx="2.2" />
+                          <path d="M21.5 10.5v3" />
+                          <rect x="5" y="9.5" width="4" height="5" rx="0.6" class="qa-fill" />
+                        </svg></span>
+                      <p><b>Battery below 80%</b><span class="qa-pill">New battery</span></p>
+                    </li>
+                    <li>
+                      <span class="qa-ico" aria-hidden="true"><svg viewBox="0 0 24 24">
+                          <rect x="6" y="2.5" width="12" height="19" rx="2.6" />
+                          <rect x="8.2" y="12" width="7.6" height="6.8" rx="0.6" class="qa-fill" />
+                        </svg></span>
+                      <p><b>Half the screen or more dark</b><span class="qa-pill">New screen</span></p>
+                    </li>
+                    <li class="qa-skip">
+                      <span class="qa-ico" aria-hidden="true"><svg viewBox="0 0 24 24">
+                          <rect x="6" y="2.5" width="12" height="19" rx="2.6" />
+                          <path d="M10 5.5l2.4 4-2 2.6 2.8 3.4" />
+                        </svg></span>
+                      <p><b>Minor cracks only</b><span class="qa-pill">Not repaired</span></p>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="qa-arrow" aria-hidden="true" data-reveal="fade" style="--i:4"><svg viewBox="0 0 48 48">
+                  <path d="M8 24h30M28 13l11 11-11 11" />
+                </svg></li>
+
+              <!-- 3 · Sell: QA before it goes out at RM299 -->
+              <li class="qa-card qa-sell" data-reveal style="--i:4">
+                <figure class="qa-media qa-hero">
+                  <img src="assets/images/rewatt-on-phone.png"
+                    alt="A refurbished phone with the white reWatt module fitted on its back" width="772" height="349">
+                  <figcaption class="qa-price"><span>Phone + module</span><b>RM299</b></figcaption>
+                </figure>
+                <div class="qa-main">
+                  <div class="qa-head">
+                    <span class="qa-step">3</span>
+                    <div>
+                      <p class="qa-tag">QA · before sale</p>
+                      <h3>Sell</h3>
+                    </div>
+                  </div>
+                  <p class="qa-lede">Every phone sold passes <b>all three</b>.</p>
+                  <ul class="qa-list">
+                    <li><span class="qa-ico" aria-hidden="true"><svg viewBox="0 0 24 24">
+                          <rect x="2.5" y="7" width="17" height="10" rx="2.2" />
+                          <path d="M21.5 10.5v3" />
+                          <rect x="5" y="9.5" width="11" height="5" rx="0.6" class="qa-fill" />
+                        </svg></span><b>Battery 80% or more</b><span class="qa-ok" aria-hidden="true"></span></li>
+                    <li><span class="qa-ico" aria-hidden="true"><svg viewBox="0 0 24 24">
+                          <rect x="6" y="2.5" width="12" height="19" rx="2.6" />
+                          <path d="M10.5 18.5h3" />
+                        </svg></span><b>Fully working screen</b><span class="qa-ok" aria-hidden="true"></span></li>
+                    <li><span class="qa-ico" aria-hidden="true"><svg viewBox="0 0 24 24">
+                          <path
+                            d="M3 8.5A1.5 1.5 0 0 1 4.5 7h3l1.6-2.5h5.8L16.5 7h3A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z" />
+                          <circle cx="12" cy="12.8" r="3.6" />
+                        </svg></span><b>Working camera</b><span class="qa-ok" aria-hidden="true"></span></li>
+                  </ul>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- ============ A6 · Appendix: Lecture-hall test ============ -->
+        <section class="slide frame sa" data-label="A6 · Lecture-hall test"
+          aria-label="Appendix A6: Lecture-hall test.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">A6 · Appendix</p>
+            <h2 class="headline" data-reveal style="--i:1">Lecture-hall test</h2>
+          </header>
+
+          <div class="body">
+            <div class="sa-figs">
+              <figure class="sa-fig" data-reveal style="--i:2">
+                <div class="sa-media" style="aspect-ratio: 16 / 9">
+                  <video poster="assets/images/lecture-hall-test-poster.jpg" autoplay muted loop playsinline
+                    preload="auto"
+                    aria-label="The reWatt module mounted on the lecture-hall wall, then a pan across the hall">
+                    <source src="assets/videos/lecture-hall-test.webm" type="video/webm">
+                    <source src="assets/videos/lecture-hall-test.mp4" type="video/mp4">
+                  </video>
+                  <img class="print-poster" src="assets/images/lecture-hall-test-poster.jpg" alt=""
+                    aria-hidden="true">
+                </div>
+                <figcaption><span class="sa-num">A6.1</span><span class="sa-cap"><b>Module on the lecture-hall
+                      wall</b></span></figcaption>
+              </figure>
+              <figure class="sa-fig" data-reveal style="--i:3">
+                <div class="sa-media" style="aspect-ratio: 9 / 16">
+                  <video poster="assets/images/lecture-hall-prototype-portrait-poster.jpg" autoplay muted loop
+                    playsinline preload="auto"
+                    aria-label="The reWatt prototype on the lecturer's desk, then a pan across the hall">
+                    <source src="assets/videos/lecture-hall-prototype-portrait.webm" type="video/webm">
+                    <source src="assets/videos/lecture-hall-prototype-portrait.mp4" type="video/mp4">
+                  </video>
+                  <img class="print-poster" src="assets/images/lecture-hall-prototype-portrait-poster.jpg" alt=""
+                    aria-hidden="true">
+                </div>
+                <figcaption><span class="sa-num">A6.2</span><span class="sa-cap"><b>Prototype on the lecturer’s
+                      desk</b></span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ A7 · Appendix: Facility staff ============ -->
+        <section class="slide frame sa" data-label="A7 · Facility staff" aria-label="Appendix A7: Facility staff.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">A7 · Appendix</p>
+            <h2 class="headline" data-reveal style="--i:1">Facility staff</h2>
+          </header>
+
+          <div class="body">
+            <div class="sa-figs">
+              <figure class="sa-fig" data-reveal style="--i:2">
+                <div class="sa-media" style="aspect-ratio: 3 / 4">
+                  <img src="assets/images/facility-staff.jpg"
+                    alt="A facility staff member holding the reWatt prototype beside an electrical distribution board"
+                    width="720" height="960">
+                </div>
+                <figcaption><span class="sa-num">A7.1</span><span class="sa-cap"><b>Hands-on with facility
+                      staff</b></span></figcaption>
+              </figure>
+              <figure class="sa-fig" data-reveal style="--i:3">
+                <div class="sa-media" style="aspect-ratio: 4 / 3">
+                  <img src="assets/images/appendix-support-form-team.jpg"
+                    alt="The team with a facility staff member, holding a signed project support form and the reWatt prototype"
+                    width="1400" height="1050">
+                </div>
+                <figcaption><span class="sa-num">A7.2</span><span class="sa-cap"><b>Project support form handed
+                      over</b></span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ A8 · Appendix: Prototype and teardown ============ -->
+        <section class="slide frame sa" data-label="A8 · Prototype and teardown"
+          aria-label="Appendix A8: Prototype and teardown.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">A8 · Appendix</p>
+            <h2 class="headline" data-reveal style="--i:1">Prototype and teardown</h2>
+          </header>
+
+          <div class="body">
+            <!-- The teardown large, every other angle around it -->
+            <div class="a3">
+              <div class="a3-tile a3-hero" data-reveal style="--i:2">
+                <img src="assets/images/appendix-prototype-teardown.jpg"
+                  alt="The open reWatt module: ESP32-C6 controller, SHT31 and SGP41 sensors, LD2412 radar, a Type-C 1-to-2 splitter and a Type-C 180° adapter in a 3D-printed case"
+                  width="932" height="1300">
+              </div>
+              <div class="a3-tile a3-wide" data-reveal style="--i:3">
+                <img src="assets/images/appendix-prototype-on-phone.jpg"
+                  alt="The reWatt module clipped onto the back of an old phone, with a Type-C cable plugged in"
+                  width="1101" height="507">
+              </div>
+              <div class="a3-tile" data-reveal style="--i:4">
+                <img src="assets/images/appendix-prototype-assembled.jpg"
+                  alt="The assembled reWatt module standing on its edge, seen from a three-quarter angle" width="654"
+                  height="819">
+              </div>
+              <div class="a3-tile" data-reveal style="--i:5">
+                <img src="assets/images/appendix-prototype-angle.jpg"
+                  alt="The reWatt module from above at an angle, with the cable plugged in" width="793" height="819">
+              </div>
+              <div class="a3-tile" data-reveal style="--i:6">
+                <img src="assets/images/appendix-prototype-on-phone-angle.jpg"
+                  alt="Close-up of the reWatt module on the back of a phone" width="819" height="733">
+              </div>
+              <div class="a3-tile" data-reveal style="--i:7">
+                <img src="assets/images/appendix-prototype-port.jpg"
+                  alt="The back of the reWatt module and its Type-C 180° adapter, rated 240 W" width="819" height="688">
+              </div>
+              <div class="a3-tile" data-reveal style="--i:8">
+                <img src="assets/images/appendix-prototype-open-case.jpg"
+                  alt="The reWatt case opened flat: the lid beside the tray of parts" width="899" height="768">
+              </div>
+              <div class="a3-tile" data-reveal style="--i:9">
+                <img src="assets/images/appendix-prototype-teardown-flipped.jpg"
+                  alt="The open reWatt tray from the other end" width="556" height="819">
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ A9 · Appendix: Letters of endorsement ============ -->
+        <section class="slide frame sa" data-label="A9 · Letters of endorsement"
+          aria-label="Appendix A9: Letters of endorsement.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">A9 · Appendix</p>
+            <h2 class="headline" data-reveal style="--i:1">Letters of endorsement</h2>
+          </header>
+
+          <div class="body">
+            <div class="sa-figs">
+              <figure class="sa-fig" data-reveal style="--i:2">
+                <div class="sa-media sa-media-doc" style="aspect-ratio: 778 / 1100">
+                  <img src="assets/images/appendix-endorsement-1.jpg"
+                    alt="Project support form signed by Prof Ir Dr Nahrizul Adib Kadri, Pengarah, Penerbit Universiti Malaya, 5 August 2026"
+                    width="778" height="1100">
+                </div>
+              </figure>
+              <figure class="sa-fig" data-reveal style="--i:3">
+                <div class="sa-media sa-media-doc" style="aspect-ratio: 778 / 1100">
+                  <img src="assets/images/appendix-endorsement-2.jpg"
+                    alt="Executive summary signed by Ts. Mohd Adiel Azhar bin Harun, Ketua, Bahagian Teknologi Baharu, Jabatan Teknologi Digital, Universiti Malaya, 6 August 2026"
+                    width="778" height="1100">
+                </div>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ A10 · Appendix: Letters of endorsement ============ -->
+        <section class="slide frame sa" data-label="A10 · Letters of endorsement"
+          aria-label="Appendix A10: Letters of endorsement.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">A10 · Appendix</p>
+            <h2 class="headline" data-reveal style="--i:1">Letters of endorsement</h2>
+          </header>
+
+          <div class="body">
+            <div class="sa-figs">
+              <figure class="sa-fig" data-reveal style="--i:2">
+                <div class="sa-media sa-media-doc" style="aspect-ratio: 784 / 1100">
+                  <img src="assets/images/appendix-endorsement-3.jpg"
+                    alt="Project support form signed by Muhammad Daniel, Research Assistant, UM Sustainable Development Centre, 6 August 2026"
+                    width="784" height="1100">
+                </div>
+              </figure>
+              <figure class="sa-fig" data-reveal style="--i:3">
+                <div class="sa-media sa-media-doc" style="aspect-ratio: 787 / 1100">
+                  <img src="assets/images/appendix-endorsement-4.jpg"
+                    alt="Project support form signed by Azry Nizam B. Wahid, Penolong Jurutera (JA29), Fakulti Pendidikan, Universiti Malaya"
+                    width="787" height="1100">
+                </div>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ A11 · Sources: every source in the deck, on one page ============ -->
+        <section class="slide frame sa sa-sources" data-label="A11 · Sources"
+          aria-label="Appendix A11: Sources for the figures in this deck.">
+          <p class="event-tag ilmu-tag"><span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span><span class="ilmu-sep" aria-hidden="true"></span><span>Jom Bina Hackathon</span></p>
+          <header>
+            <p class="kicker" data-reveal style="--i:0">A11 · Appendix</p>
+            <h2 class="headline" data-reveal style="--i:1">Sources</h2>
+          </header>
+
+          <div class="body">
+            <div class="sa-src-grid">
+              <section class="sa-src-card sa-src-main" data-reveal style="--i:2" aria-label="Sources for slide 2">
+                <h3><span>Slide 2</span>Electricity waste and fire</h3>
+                <ul>
+                  <li><a href="https://cendekia.unisza.edu.my/neuaxis-e/Record/ump-11348/Details" target="_blank" rel="noopener noreferrer">UMP, Smart Lecture Hall Control System, 2016: 35% less AC and lighting energy<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h10v10M18 6 6 18" /></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+                  <li><a href="https://www.researchgate.net/publication/4319523_FKEE_Approaches_in_Solving_Energy_Wasting_Occurrences_in_UMP's_Lecture_Halls" target="_blank" rel="noopener noreferrer">UMP FKEE, energy wasting in lecture halls, 2008<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h10v10M18 6 6 18" /></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+                  <li><a href="https://intrest.utm.my/index.php/intrest/article/download/118/60" target="_blank" rel="noopener noreferrer">INTREST (UTM), 2021: 149 fires at academic institutions, Bomba data 2018–2019<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h10v10M18 6 6 18" /></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+                </ul>
+              </section>
+              <section class="sa-src-card" data-reveal style="--i:3" aria-label="Sources for slide 1 and appendix A3">
+                <h3><span>Slide 1, A3</span>The phone</h3>
+                <ul>
+                  <li><a
+                      href="https://www.vodafone.co.uk/newscentre/press-release/over-200-million-unused-devices-languishing-in-british-homes/"
+                      target="_blank" rel="noopener noreferrer">Vodafone UK, Oct 2024<svg viewBox="0 0 24 24"
+                        aria-hidden="true">
+                        <path d="M8 6h10v10M18 6 6 18" />
+                      </svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+                  <li><a href="https://www.cashify.in/cashify-white-paper-2022" target="_blank" rel="noopener noreferrer">Cashify white paper 2022 (India)<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h10v10M18 6 6 18" /></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+                  <li><a href="https://www.apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
+                      target="_blank" rel="noopener noreferrer">Apple Newsroom, Sep 2026<svg viewBox="0 0 24 24"
+                        aria-hidden="true">
+                        <path d="M8 6h10v10M18 6 6 18" />
+                      </svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+                  <li>AppleInsider and InsideHook, Oct 2020</li>
+                </ul>
+              </section>
+              <div class="sa-src-side">
+                <section class="sa-src-card" data-reveal style="--i:4" aria-label="Sources for slide 11 and appendix A2">
+                  <h3><span>Slide 11, A2</span>Impact</h3>
+                  <ul>
+                    <li>reWatt impact model</li>
+                    <li><a href="https://www.mytnb.com.my/tariff/index.html" target="_blank"
+                        rel="noopener noreferrer">TNB 2025 tariffs<svg viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M8 6h10v10M18 6 6 18" />
+                        </svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+                    <li><a
+                        href="https://www1.maine.gov/dps/fmo/sites/maine.gov.dps.fmo/files/inline-files/nfpa_smoke_alarms_in_u.s._home_fires.pdf"
+                        target="_blank" rel="noopener noreferrer">NFPA, Smoke Alarms in U.S. Home Fires<svg
+                          viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M8 6h10v10M18 6 6 18" />
+                        </svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+                    <li><a
+                        href="https://www.fox5atlanta.com/news/we-asked-99-burglars-20-questions-their-answers-could-make-you-safer"
+                        target="_blank" rel="noopener noreferrer">FOX 5 Atlanta, survey of 99 burglars<svg
+                          viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M8 6h10v10M18 6 6 18" />
+                        </svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+                  </ul>
+                </section>
+                <section class="sa-src-card" data-reveal style="--i:5" aria-label="Sources for the theft figures on slide 2">
+                  <h3><span>Slide 2</span>Theft and loss</h3>
+                  <ul>
+                    <li><a href="https://media.lsu.co.uk/2015/11/23/endsleigh-6-out-of-10-students-damage-or-break-their-phones-while-at-university/" target="_blank" rel="noopener noreferrer">Endsleigh and NUS student survey, UK, 2015<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h10v10M18 6 6 18" /></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+                    <li><a href="https://www.theinsuranceemporium.co.uk/blog/university-survey/" target="_blank" rel="noopener noreferrer">The Insurance Emporium, student survey, UK<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h10v10M18 6 6 18" /></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+                  </ul>
+                  <p class="sa-src-calc"><b>Photos</b> House fire: Tony Webster, CC BY 2.0 · Burglar: rawpixel, CC0</p>
+                </section>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Wayfinding: where am I, where can I go -->
+  <nav class="pager" id="pager" aria-label="Slides">
+    <button class="pager-btn" id="prev" type="button" aria-label="Previous slide">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M14.5 5.5 8 12l6.5 6.5" />
+      </svg>
+    </button>
+    <div class="pager-dots" id="dots"></div>
+    <button class="pager-btn" id="next" type="button" aria-label="Next slide">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M9.5 5.5 16 12l-6.5 6.5" />
+      </svg>
+    </button>
+  </nav>
+
+  <button class="replay" id="replay" type="button" aria-label="Replay animation">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M4 12a8 8 0 1 0 2.4-5.7" />
+      <path d="M4 4v4.5h4.5" />
+    </svg>
+  </button>
+
+  <div class="sr-only" id="announcer" aria-live="polite"></div>
+
+  <script src="js/main.js?v=10eadfa9"></script>
+</body>
+
+</html>

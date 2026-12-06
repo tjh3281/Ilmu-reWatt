@@ -1,0 +1,694 @@
+/* IlmuCode deck: what differs from the Sime Darby deck's stylesheet (../../sime-darby/css/styles.css).
+   Loaded after it, so these rules win. */
+
+/* ---------- Slide 1: the line, then the drawer's two figures ----------
+   One left edge (120px) for everything. The line steps down in weight: a quiet lead-in, a heavy
+   white phrase, the payoff in the brand gradient. A hairline separates it from the figures. */
+.in-photo { transform: translateX(220px); }     /* the phones move right, clear of the words; the left is bare table */
+.in::before {                                    /* a deeper, longer shade so the words sit on calm ground */
+  background:
+    linear-gradient(90deg, rgba(6, 6, 5, 0.92) 0%, rgba(6, 6, 5, 0.72) 26%, rgba(6, 6, 5, 0.3) 46%, rgba(6, 6, 5, 0) 62%),
+    radial-gradient(120% 90% at 0% 100%, rgba(6, 6, 5, 0.55), rgba(6, 6, 5, 0) 60%);
+}
+.in-title {                                     /* set in capitals: a poster line, not a sentence */
+  left: 120px;
+  top: 280px;
+  font-size: 86px;
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+.in-k {
+  margin-bottom: 26px;
+  font-size: 30px;
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: rgba(255, 255, 255, 0.62);
+}
+/* "trash": red, each letter knocked a little off true, as if tossed in a bin */
+.in-trash {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 0.18em 0 0.06em;
+  color: #FF3B30;
+  font-size: 1.25em;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-shadow: 0 4px 18px rgba(255, 59, 48, 0.35);
+}
+.in-trash i { display: inline-block; font-style: normal; }
+.in-trash i:nth-child(1) { transform: translateY(-3px) rotate(-9deg); }
+.in-trash i:nth-child(2) { transform: translateY(4px) rotate(7deg); }
+.in-trash i:nth-child(3) { transform: translateY(-1px) rotate(-4deg); }
+.in-trash i:nth-child(4) { transform: translateY(5px) rotate(11deg); }
+.in-trash i:nth-child(5) { transform: translateY(-2px) rotate(-6deg); }
+.in-title em {
+  display: inline-block;
+  padding-bottom: 0.08em;                        /* room for the descender under the clipped gradient */
+  background: linear-gradient(100deg, #09D32F 0%, #1BCB85 55%, #45C3DD 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 8px 28px rgba(9, 211, 47, 0.22));
+}
+
+.in-stats {
+  position: absolute;
+  z-index: 2;
+  left: 120px;
+  top: 648px;
+  display: flex;
+  align-items: stretch;
+  padding-top: 44px;
+}
+.in-stats::before {                              /* the hairline, with a short brand-green lead */
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 580px;
+  height: 1px;
+  background: linear-gradient(90deg, #1BCB85 0 72px, rgba(255, 255, 255, 0.16) 72px 100%);
+}
+.in-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0;
+}
+.in-stat + .in-stat {
+  margin-left: 56px;
+  padding-left: 56px;
+  border-left: 1px solid rgba(255, 255, 255, 0.16);
+}
+.in-stat b {
+  font-size: 84px;
+  line-height: 0.9;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: #FFFFFF;
+  font-variant-numeric: tabular-nums;
+}
+.in-stat b i {
+  font-style: normal;
+  margin-left: 4px;
+  font-weight: 600;
+  color: #1BCB85;
+}
+.in-stat span {
+  font-size: 26px;
+  line-height: 1.35;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.66);
+}
+
+/* reWatt's links page as a QR code: a white card, bottom right, over the phones */
+.in-qr {
+  position: absolute;
+  z-index: 2;
+  right: 64px;
+  bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 16px 14px;
+  border-radius: 22px;
+  background: #FFFFFF;
+  box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.8);
+  text-decoration: none;
+}
+.in-qr img { display: block; width: 210px; height: 210px; }
+.in-qr-cap { display: flex; flex-direction: column; align-items: center; font-size: 19px; line-height: 1.25; font-weight: 600; color: var(--ink-2); }
+.in-qr-cap b { font-size: 26px; font-weight: 800; letter-spacing: -0.01em; color: var(--ink); }
+
+/* ---------- Slide 2: three problems on campus (the Y-crack layout) ---------- */
+/* Top: "35%" and its unit beside it; the caption on its own, no figure in front */
+.s2-wedge .s2-num { font-size: 290px; }
+.s2-wedge .s2-unit { left: 1335px; top: 128px; }
+.s2-wedge .s2-facts { left: 900px; }
+.s2-wedge .s2-facts li { font-size: 40px; }
+/* Left: where the fires were, under the unit */
+.s2-fire .s2-facts-top { top: 392px; }
+.s2-fire .s2-facts-top li { font-size: 44px; }
+.s2-fire .s2-facts-top i { font-size: 44px; }
+.s2-fire .s2-k { top: 530px; }
+.s2-fire .s2-big { top: 596px; }
+.s2-fire .s2-unit { top: 838px; }
+.s2-fire .s2-where { position: absolute; left: 52px; top: 940px; margin: 0; }
+
+/* ---------- A1 Â· The empty lecture hall ----------
+   Left, the video as a live feed: a red "live" dot and three flags (AC, lights, nobody) pulsing on it,
+   and a faint red edge, so the problem reads before any words do. Right, the same three flags spelled
+   out in red-tinted cards, then the answer in one green panel: 35%, and reWatt.
+   The right column is exactly as tall as the video, top and bottom, so the two read as a pair. */
+.eh-stage {
+  flex: 1 1 auto;
+  min-height: 0;
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: auto 860px;
+  justify-content: center;
+  align-items: start;
+  column-gap: 72px;
+}
+.eh-feed { margin: 0; display: flex; flex-direction: column; gap: 18px; }
+.eh-feed figcaption { display: flex; align-items: center; gap: 14px; }
+.eh-media {
+  height: 740px;
+  aspect-ratio: 9 / 16;
+  border-radius: 30px;
+  background: #0B0F0D;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 36px 60px -34px rgba(60, 14, 4, 0.55);
+}
+.eh-media::after {                               /* a faint red edge: something is wrong in here */
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 3px rgba(227, 64, 30, 0.75), inset 0 0 60px rgba(227, 64, 30, 0.28);
+}
+.eh-live {
+  position: absolute;
+  z-index: 2;
+  left: 24px;
+  top: 24px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #FF3B30;
+  box-shadow: 0 0 0 4px rgba(255, 59, 48, 0.25), 0 0 14px rgba(255, 59, 48, 0.8);
+}
+.eh-flags {
+  position: absolute;
+  z-index: 2;
+  right: 18px;
+  top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.eh-flag {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: rgba(16, 8, 6, 0.62);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  box-shadow: inset 0 0 0 1.5px rgba(255, 120, 90, 0.85);
+  color: #FF8A6B;
+}
+.eh-flag::after {                                /* the ring that keeps pulsing: it's still on */
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px rgba(255, 90, 60, 0.7);
+  opacity: 0;
+}
+.eh-flag svg, .eh-ico svg, .eh-power svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.eh-flag svg { width: 26px; height: 26px; }
+
+.eh-notes { height: 740px; display: flex; flex-direction: column; gap: 20px; min-width: 0; }
+.eh-list { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.eh-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 28px 26px 30px;
+  border-radius: 24px;
+  background: #FFF4F0;
+  box-shadow: inset 0 0 0 1px rgba(227, 64, 30, 0.16);
+}
+.eh-ico {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 10px;
+  border-radius: 50%;
+  background: #E3401E;
+  color: #FFFFFF;
+  box-shadow: 0 10px 20px -10px rgba(227, 64, 30, 0.8);
+}
+.eh-ico svg { width: 28px; height: 28px; }
+.eh-list b { font-size: 30px; line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+.eh-list span { font-size: 19px; line-height: 1.38; color: var(--ink-2); text-wrap: balance; }
+
+.eh-answer {                                   /* the answer, as one panel the width of the three problems */
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;                       /* the figure and the answer stay together, centred in the panel */
+  padding: 40px 44px;
+  border-radius: 24px;
+  background: #F0FBF3;
+  box-shadow: inset 0 0 0 1px rgba(10, 159, 69, 0.18);
+}
+.eh-fig { margin: 0; display: flex; flex-direction: column; gap: 18px; }
+.eh-fig b {
+  align-self: flex-start;
+  font-size: 180px;
+  line-height: 0.9;
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  background: linear-gradient(100deg, #09D32F 0%, #1BCB85 60%, #45C3DD 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.eh-fig span { max-width: 640px; font-size: 28px; line-height: 1.35; font-weight: 600; color: var(--ink); text-wrap: balance; }
+.eh-turn {
+  margin: 30px 0 0;
+  padding-top: 26px;
+  border-top: 1px solid rgba(10, 159, 69, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 24px;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #0B6B32;
+}
+.eh-logo {                                      /* the reWatt app icon, sized to the line */
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 22.5%;
+  box-shadow: 0 0 0 1px rgba(10, 159, 69, 0.18), 0 4px 10px -4px rgba(10, 80, 40, 0.35);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .slide.is-playing .eh-live { animation: eh-blink 1.4s steps(1, end) infinite; }
+  .slide.is-playing .eh-flag::after { animation: eh-ping 2.4s ease-out infinite; }
+  .slide.is-playing .eh-flag:nth-child(2)::after { animation-delay: 0.8s; }
+  .slide.is-playing .eh-flag:nth-child(3)::after { animation-delay: 1.6s; }
+}
+@keyframes eh-blink { 50% { opacity: 0.25; } }
+@keyframes eh-ping { 0% { opacity: 0.9; transform: scale(1); } 70%, 100% { opacity: 0; transform: scale(1.45); } }
+
+/* ---------- 10 Â· Real User, Real Feedback: each quote under the torn strip of its signed letter ----------
+   The slide is a desk in soft daylight; the letters are paper on it, taped down, the quoted words marked
+   in the brand green. The quote is the hero, the strip is the proof. */
+.fb { background: #F4F3EF; }
+.fb-cols {
+  flex: 1 1 auto;
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(3, 540px);
+  justify-content: space-between;
+  align-items: start;
+}
+.fb-col { margin: 0; display: flex; flex-direction: column; }
+
+.fb-paper { position: relative; transform: rotate(var(--tilt, 0deg)); }
+.fb-sheet {
+  position: relative;
+  height: 340px;
+  overflow: hidden;
+  background: #FFFFFF;
+  /* the bottom edge is torn */
+  clip-path: polygon(0 0, 100% 0, 100% 92%, 96% 95%, 91% 91.5%, 86% 96%, 80% 92.5%, 74% 97%, 68% 92%, 62% 95.5%,
+    56% 91.5%, 50% 96.5%, 44% 92.5%, 38% 96%, 32% 91.5%, 26% 95.5%, 20% 92%, 14% 96.5%, 8% 92.5%, 3% 95.5%, 0 92%);
+}
+.fb-paper::before {                              /* the paper's shadow on the desk (clip-path eats box-shadow) */
+  content: "";
+  position: absolute;
+  inset: 6px 4px 10px;
+  border-radius: 2px;
+  box-shadow: 0 18px 34px -10px rgba(40, 34, 20, 0.28), 0 3px 8px rgba(40, 34, 20, 0.10);
+}
+.fb-sheet img { position: absolute; height: auto; max-width: none; }   /* place and zoom: inline, per letter */
+.fb-mark {                                       /* a highlighter pass, drawn by hand */
+  position: absolute;
+  border-radius: 3px 6px 4px 7px;
+  background: rgba(9, 211, 47, 0.30);
+  mix-blend-mode: multiply;
+  transform: skewX(-6deg);
+}
+.fb-tape {
+  position: absolute;
+  z-index: 2;
+  left: -18px;                                   /* on the corner, clear of the letter's words */
+  top: -10px;
+  width: 104px;
+  height: 30px;
+  background: rgba(236, 228, 205, 0.82);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  transform: rotate(-32deg);
+  clip-path: polygon(2% 8%, 98% 0, 100% 92%, 1% 100%);
+}
+
+.fb-quote {
+  position: relative;
+  margin: 30px 0 0;
+  padding-top: 46px;
+  font-size: 36px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.022em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.fb-quote::before {                              /* the opening mark: a serif glyph, large, in the brand green */
+  content: "\201C";
+  position: absolute;
+  left: -6px;
+  top: -22px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 120px;
+  line-height: 1;
+  font-weight: 700;
+  color: var(--leaf);
+}
+.fb-quote::after { content: "\201D"; }
+.fb-quote { quotes: none; }
+.fb-quote::after { color: var(--ink); }
+.fb-who { margin-top: 18px; display: flex; flex-direction: column; gap: 4px; padding-left: 18px; border-left: 3px solid var(--leaf); }
+.fb-who b { font-size: 21px; line-height: 1.25; font-weight: 700; color: var(--ink); }
+.fb-who span { font-size: 19px; line-height: 1.3; color: var(--ink-2); }
+
+.fb-built {
+  align-self: flex-start;
+  margin: 20px 0 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px 10px 10px;
+  border-radius: 999px;
+  background: #E7F8EC;
+  box-shadow: inset 0 0 0 1px rgba(10, 159, 69, 0.22);
+  font-size: 19px;
+  line-height: 1.2;
+  color: #0B5E2B;
+}
+.fb-built svg { flex: none; width: 28px; height: 28px; padding: 5px; border-radius: 50%; background: var(--leaf-deep); fill: none; stroke: #FFFFFF; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Two offices of UM, side by side under the quotes, as matching cards: a picture on the left
+   (the building; the university crest), the words beside it */
+.fb-orgs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.fb-office {
+  margin: 0;
+  height: 176px;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 0 36px 0 0;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #FFFFFF;
+  box-shadow: 0 16px 36px -16px rgba(40, 34, 20, 0.3), 0 0 0 1px rgba(40, 34, 20, 0.06);
+  font-size: 24px;
+  line-height: 1.3;
+  color: var(--ink-2);
+}
+.fb-office b { display: block; margin-bottom: 2px; font-size: 26px; font-weight: 700; letter-spacing: -0.01em; color: var(--ink); }
+.fb-office-pic {
+  flex: none;
+  width: 220px;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 42%;
+}
+.fb-crest {                                      /* the crest on a soft tint of its own navy */
+  flex: none;
+  align-self: stretch;
+  width: 220px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(160deg, #F1F1F8, #E6E6F2);
+}
+.fb-crest img { width: auto; height: 108px; filter: drop-shadow(0 6px 10px rgba(30, 30, 90, 0.22)); }
+
+/* The edge between the crest and the words is a battery gauge: five cells, the bottom three
+   lit (60%), the top two left empty. On entrance the cells light up from the bottom, once. */
+.fb-cells {
+  flex: none;
+  align-self: stretch;
+  margin-left: -28px;
+  width: 12px;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 4px;
+}
+.fb-cells i { flex: 1 1 0; background: rgba(43, 47, 94, 0.2); }
+.fb-cells i:nth-child(-n+3) { background: linear-gradient(90deg, #0A9F45, #09D32F); }
+@media (prefers-reduced-motion: no-preference) {
+  .js .fb .fb-cells i:nth-child(-n+3) { opacity: 0; }
+  .slide.fb.is-playing .fb-cells i:nth-child(-n+3) { animation: fade 240ms ease-out calc(1750ms + var(--c, 0) * 160ms) both; }
+  .fb-cells i:nth-child(2) { --c: 1; }
+  .fb-cells i:nth-child(3) { --c: 2; }
+}
+.fb-safety { font-size: 21px; line-height: 1.38; }
+.fb-safety b { display: inline; margin: 0; font-size: inherit; }
+
+/* Battery Care System: a battery bar in three zones (charging up to 40%, the 40 to 60% band it
+   keeps to, not charging past 60%), the zone names and both limits under it, then one line. */
+.fb-safety-txt { flex: 1 1 auto; min-width: 0; }
+.fb-bcs { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
+.fb-bcs-head { font-size: 16px; line-height: 1.2; font-weight: 700; color: var(--ink); }
+.fb-bcs-bar {
+  position: relative;
+  display: flex;
+  height: 20px;
+  margin-right: 8px;
+  padding: 2px;
+  border: 2px solid #A8A8A8;
+  border-radius: 7px;
+  background: #F6F6F6;
+}
+.fb-bcs-bar::after {                             /* the terminal */
+  content: "";
+  position: absolute;
+  right: -8px;
+  top: 50%;
+  width: 4px;
+  height: 9px;
+  border-radius: 0 2px 2px 0;
+  background: #A8A8A8;
+  transform: translateY(-50%);
+}
+.fb-bcs-bar i { display: block; height: 100%; }
+.fb-bcs-low { width: 40%; border-radius: 3px 0 0 3px; background: #D3EDD1; }
+.fb-bcs-mid {
+  width: 20%;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #3CC85A, #6FC3E3);
+  transform-origin: left center;
+}
+.fb-bcs-tags { position: relative; height: 24px; margin: 0 12px 0 4px; }
+.fb-bcs-tags i {
+  position: absolute;
+  top: 0;
+  left: var(--x);
+  transform: translateX(-50%);
+  font-style: normal;
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--leaf-deep);
+}
+.fb-bcs-tags .is-on, .fb-bcs-tags .is-off { padding: 0 11px; border-radius: 999px; }
+.fb-bcs-tags .is-on { background: #E7F8EC; }
+.fb-bcs-tags .is-off { background: #EDEDED; color: #6E6E6E; }
+.fb-bcs-note { font-size: 17px; line-height: 1.25; color: var(--ink-2); }
+@media (prefers-reduced-motion: no-preference) {
+  .slide.fb.is-playing .fb-bcs-mid { animation: fb-band 520ms cubic-bezier(0.6, 0, 0.3, 1) 1900ms both; }
+}
+@keyframes fb-band { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* Slide 10 entrance, about 1.6 s, once: each letter is laid on the desk, the tape goes on,
+   the highlighter runs across the quoted words, then the quote and who said it come up. */
+.js .fb .fb-paper, .js .fb .fb-tape, .js .fb .fb-quote, .js .fb .fb-who, .js .fb .fb-built, .js .fb .fb-office { opacity: 0; }
+.js .fb .fb-mark { transform: skewX(-6deg) scaleX(0); }
+.fb-mark { transform-origin: left center; }
+.slide.fb.is-playing .fb-paper { animation: fb-lay 620ms cubic-bezier(0.2, 0.9, 0.25, 1.15) calc(150ms + var(--n) * 120ms) both; }
+.slide.fb.is-playing .fb-tape { animation: fb-tape 260ms ease-out calc(560ms + var(--n) * 120ms) both; }
+.slide.fb.is-playing .fb-mark { animation: fb-mark 360ms cubic-bezier(0.6, 0, 0.3, 1) calc(820ms + var(--n) * 120ms + var(--m) * 160ms) both; }
+.slide.fb.is-playing .fb-quote { animation: rise 600ms var(--ease-out) calc(760ms + var(--n) * 120ms) both; }
+.slide.fb.is-playing .fb-who { animation: rise 600ms var(--ease-out) calc(880ms + var(--n) * 120ms) both; }
+.slide.fb.is-playing .fb-built { animation: fb-pop 520ms cubic-bezier(0.3, 1.4, 0.5, 1) 1320ms both; }
+.slide.fb.is-playing .fb-office { animation: rise 700ms var(--ease-out) 1250ms both; }
+.slide.fb.is-playing .fb-safety { animation-delay: 1370ms; }
+@keyframes fb-lay {
+  from { opacity: 0; transform: translateY(-46px) rotate(calc(var(--tilt, 0deg) + 7deg)) scale(1.06); }
+  to { opacity: 1; transform: rotate(var(--tilt, 0deg)); }
+}
+@keyframes fb-tape { from { opacity: 0; transform: rotate(-32deg) scale(1.4); } to { opacity: 1; transform: rotate(-32deg); } }
+@keyframes fb-mark { from { transform: skewX(-6deg) scaleX(0); } to { transform: skewX(-6deg) scaleX(1); } }
+@keyframes fb-pop { from { opacity: 0; transform: scale(0.7); } to { opacity: 1; transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) {
+  .slide.fb.is-playing :is(.fb-paper, .fb-tape, .fb-quote, .fb-who, .fb-built, .fb-office) { animation: fade 400ms ease both !important; }
+  .slide.fb.is-playing .fb-mark { animation: none; transform: skewX(-6deg); }
+}
+@media print {
+  .js .fb :is(.fb-paper, .fb-tape, .fb-quote, .fb-who, .fb-built, .fb-office) { opacity: 1 !important; animation: none !important; }
+  .js .fb .fb-mark { transform: skewX(-6deg) !important; animation: none !important; }
+}
+/* ---------- 10 · Impact on one campus: one daylight picture with no hard edge. The e-waste dump
+   and the phones stacked for it (left, grey) fade into the campus from above (right, green).
+   The words sit on white haze at the top left and a white fade at the foot ---------- */
+.imp { background: #FFFFFF; overflow: hidden; }
+.imp-bg { position: absolute; inset: 0; }
+.imp-bg img { position: absolute; display: block; max-width: none; object-fit: cover; }
+.imp-campus { left: 380px; top: 0; width: 1540px; height: 1080px; object-position: 40% 50%; filter: saturate(1.05); }
+.imp-dump {
+  left: 0;
+  top: 0;
+  width: 1260px;
+  height: 1080px;
+  object-position: 30% 50%;
+  filter: saturate(0.7) contrast(1.05);
+  -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 42%, rgba(0, 0, 0, 0.55) 62%, transparent 86%);
+  mask-image: linear-gradient(90deg, #000 0%, #000 42%, rgba(0, 0, 0, 0.55) 62%, transparent 86%);
+}
+.imp-phones {                                    /* where the old phones go: stacked, then burned */
+  left: -40px;
+  top: 470px;
+  width: 820px;
+  height: 520px;
+  filter: saturate(0.8) contrast(1.05);
+  -webkit-mask-image: radial-gradient(ellipse 55% 55% at 45% 55%, #000 35%, transparent 100%);
+  mask-image: radial-gradient(ellipse 55% 55% at 45% 55%, #000 35%, transparent 100%);
+}
+.imp-shade {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(70% 48% at 18% 12%, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.6) 45%, rgba(255, 255, 255, 0) 100%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0) 66%, rgba(255, 255, 255, 0.88) 80%, #FFFFFF 90%);
+}
+
+.imp-kicker { position: absolute; left: 68px; top: 56px; margin: 0; }
+.imp-title {
+  position: absolute;
+  left: 64px;
+  top: 104px;
+  margin: 0;
+  font-size: 112px;
+  line-height: 0.96;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+}
+.imp-title em { font-style: normal; color: var(--leaf-deep); }
+
+/* The phone with its module, where the two pictures meet */
+.imp-hero { position: absolute; left: 600px; top: 450px; width: 500px; height: 230px; }
+.imp-glow {
+  position: absolute;
+  inset: -80px -70px;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.35) 55%, rgba(255, 255, 255, 0) 100%);
+}
+.imp-hero img {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 500px;
+  height: auto;
+  transform: rotate(-8deg);
+  filter: drop-shadow(0 28px 30px rgba(20, 30, 40, 0.45));
+}
+
+/* What each hall gets: words straight on the campus, over a soft dark-green fade from the right edge
+   that dies out before the white foot. Thin rules between the three, no cards */
+.imp-shade-right {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(270deg, rgba(6, 26, 14, 0.82) 0%, rgba(6, 26, 14, 0.62) 24%, rgba(6, 26, 14, 0.2) 40%, rgba(6, 26, 14, 0) 52%);
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 62%, transparent 82%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 62%, transparent 82%);
+}
+.imp-tiles {
+  position: absolute;
+  left: 1360px;
+  top: 116px;
+  width: 500px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+.imp-tiles li { padding: 26px 0 28px; }
+.imp-tiles li + li { border-top: 1px solid rgba(255, 255, 255, 0.28); }
+.imp-tiles li:first-child { padding-top: 0; }
+.imp-k {
+  margin: 0 0 6px;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #5EF07A;                                /* the leaf, lifted to read on the dark */
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.6);
+}
+.imp-big {
+  margin: 0;
+  font-size: 76px;
+  line-height: 1.02;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+  color: #FFFFFF;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
+}
+.imp-big small { font-size: 0.36em; font-weight: 700; letter-spacing: 0; color: rgba(255, 255, 255, 0.8); }
+.imp-small { margin: 6px 0 0; font-size: 24px; line-height: 1.3; font-weight: 500; color: rgba(255, 255, 255, 0.88); text-shadow: 0 1px 10px rgba(0, 0, 0, 0.6); }
+
+/* The campus totals, on the white fade at the foot */
+.imp-band {
+  position: absolute;
+  left: 68px;
+  right: 60px;
+  bottom: 44px;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+.imp-band-k {
+  flex: none;
+  margin: 0;
+  padding-right: 48px;
+  border-right: 2px solid rgba(0, 0, 0, 0.12);
+  font-size: 40px;
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.imp-band-k span { font-size: 22px; font-weight: 600; letter-spacing: 0; color: var(--ink-2); }
+.imp-band-figs { flex: 1; margin: 0; padding: 0; list-style: none; display: flex; justify-content: space-between; }
+.imp-band-figs li { display: flex; flex-direction: column; gap: 4px; }
+.imp-band-figs b { font-size: 68px; line-height: 1; font-weight: 800; letter-spacing: -0.035em; color: var(--leaf-deep); }
+.imp-band-figs span { font-size: 22px; font-weight: 600; color: var(--ink-2); }
+
+/* ---------- The event tag on every slide: ILMUcode Jom Bina Hackathon, a purple pill ----------
+   (the ILMUcode logo is drawn: a gear, ILMU in bold and code in regular) */
+.event-tag.ilmu-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 18px 7px 13px;
+  background: linear-gradient(100deg, #9B6BFF 0%, #7C3AED 52%, #5B21B6 100%);
+  box-shadow: 0 8px 20px -12px rgba(91, 33, 182, 0.75);
+}
+.ilmu-logo { display: inline-flex; align-items: center; gap: 6px; line-height: 1; }
+.ilmu-logo svg { width: 1.2em; height: 1.2em; flex: none; stroke: none; }
+.ilmu-word { font-weight: 400; letter-spacing: -0.01em; }
+.ilmu-word b { font-weight: 800; letter-spacing: 0.01em; }
+.ilmu-sep { width: 1px; height: 16px; background: rgba(255, 255, 255, 0.5); }

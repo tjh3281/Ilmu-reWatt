@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en">
+<!-- reWatt's link page for IlmuCode, written by ilmucode/make_ilmucode.py from links/index.html:
+     edit that page, not this one. (Our own Linktree.) To change a link, edit its <a> below.
+     Links open in the same tab on purpose: in-app browsers handle new tabs badly.
+     Layout: the co-brand lockup, one statement, the product under a single light, then the links. -->
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>reWatt links</title>
+  <meta name="description" content="Watch the reWatt video, see the pitch deck, try the app demos and read the user manual.">
+  <meta name="theme-color" content="#06100B">
+  <link rel="canonical" href="https://tjh3281.github.io/Ilmu-reWatt/links/">
+  <link rel="icon" href="../assets/images/rewatt-app-icon.png">
+  <link rel="apple-touch-icon" href="../assets/images/rewatt-app-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tjh3281.github.io/Ilmu-reWatt/links/">
+  <meta property="og:title" content="reWatt">
+  <meta property="og:description" content="Turning old phones into smarter, safer, energy-saving campuses.">
+  <meta property="og:image" content="https://tjh3281.github.io/Ilmu-reWatt/links/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The reWatt module on the back of an old phone">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --ground: #06100B;      /* deep forest, not neutral black */
+      --raise: #0D1913;
+      --raise-2: #13221A;
+      --line: rgb(220 240 228 / 0.09);
+      --ink: #EEF3EF;
+      --ink-2: #93A69A;
+      --leaf: #09D32F;
+      --mid: #1BCB85;
+      --tide: #45C3DD;
+      --fire: #FF7A45;        /* the deck's feature colours, lifted for a dark ground */
+      --guard: #5AA6FF;
+      --energy: #2BD483;
+      --brand: linear-gradient(100deg, var(--leaf) 4%, var(--mid) 52%, var(--tide) 96%);
+      --display: "Sora", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      --gut-l: max(20px, env(safe-area-inset-left, 0px));
+      --gut-r: max(20px, env(safe-area-inset-right, 0px));
+      --ease: cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100svh;
+      background: var(--ground);
+      color: var(--ink);
+      font: 100%/1.45 system-ui, -apple-system, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -webkit-text-size-adjust: 100%;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+    a, button { touch-action: manipulation; }
+    h1, h2, p, ul { margin: 0; padding: 0; }
+    ul { list-style: none; }
+    img { display: block; max-width: 100%; }
+    svg { display: block; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    :focus-visible { outline: 2px solid var(--mid); outline-offset: 3px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+    .page {
+      max-width: calc(460px + var(--gut-l) + var(--gut-r));
+      margin: 0 auto;
+      padding: calc(28px + env(safe-area-inset-top, 0px)) var(--gut-r) calc(32px + env(safe-area-inset-bottom, 0px)) var(--gut-l);
+    }
+
+    /* ---------- Lockup: reWatt × ILMUcode ---------- */
+    .lockup { display: flex; align-items: center; justify-content: center; gap: 16px; }
+    .rw { display: flex; align-items: center; gap: 10px; }
+    .rw img { width: 40px; height: 40px; border-radius: 22.5%; }
+    .rw b {
+      font: 700 27px/1 var(--display);
+      letter-spacing: -0.04em;
+      padding-bottom: 3px;
+      background: var(--brand);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .x { position: relative; width: 14px; height: 14px; flex: none; color: var(--ink-2); }
+    .x::before, .x::after { content: ""; position: absolute; left: 50%; top: 50%; width: 18px; height: 1.5px; border-radius: 1px; background: currentColor; }
+    .x::before { transform: translate(-50%, -50%) rotate(45deg); }
+    .x::after { transform: translate(-50%, -50%) rotate(-45deg); }
+    .ilmu-logo { display: flex; align-items: center; gap: 7px; font: 400 27px/1 var(--display); letter-spacing: -0.02em; color: var(--ink); }
+    .ilmu-logo svg { width: 1.05em; height: 1.05em; flex: none; stroke: none; }
+    .ilmu-word b { font-weight: 800; letter-spacing: 0; }
+    .lockup > * { flex: none; }
+    @media (max-width: 480px) { .ilmu-logo { font-size: 22px; } }
+
+    /* ---------- Statement and product, under one light ---------- */
+    .hero { position: relative; margin-top: 40px; text-align: center; }
+    .hero h1 {
+      font: 600 clamp(30px, 9vw, 40px)/1.08 var(--display);
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+    }
+
+    /* ---------- The projection: the module casts its three features up into the cards ----------
+       --u is 1% of the stage width (cqw, with vw standing in on old phones). */
+    .stage { --u: min(0.9vw, 4.6px); position: relative; margin-top: 30px; container-type: inline-size; }
+    @supports (width: 1cqw) { .stage { --u: 1cqw; } }
+
+    .feats { position: relative; z-index: 3; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .feats a {
+      position: relative;
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      height: 100%; padding: 16px 6px 13px;
+      border-radius: 20px;
+      background: linear-gradient(to bottom, var(--raise-2), var(--raise));
+      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tone) 45%, transparent),
+                  0 18px 36px -16px color-mix(in srgb, var(--tone) 70%, transparent);
+      text-align: center;
+      font-size: 14px; line-height: 1.22; font-weight: 600; letter-spacing: -0.005em;
+      transition: transform 200ms var(--ease), box-shadow 200ms ease;
+    }
+    .feats a::after {           /* where the beam lands: a lit lower edge */
+      content: ""; position: absolute; left: 22%; right: 22%; bottom: -1px; height: 2px; border-radius: 2px;
+      background: var(--tone); box-shadow: 0 0 14px 2px var(--tone);
+    }
+    .feats .art {
+      display: grid; place-items: center;
+      width: 60px; height: 60px; border-radius: 50%;
+      background: radial-gradient(closest-side, color-mix(in srgb, var(--tone) 28%, transparent), transparent);
+    }
+    .feats .art img { width: 54px; height: 54px; object-fit: contain; }
+    .feats .name { text-wrap: balance; }
+    .feats .play {
+      display: grid; place-items: center; margin-top: auto;
+      width: 26px; height: 26px; border-radius: 50%;
+      background: color-mix(in srgb, var(--tone) 18%, transparent);
+      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tone) 55%, transparent);
+      color: var(--tone);
+    }
+    .feats .play svg { width: 10px; height: 10px; margin-left: 2px; fill: currentColor; stroke: none; }
+    .t-fire { --tone: var(--fire); }
+    .t-guard { --tone: var(--guard); }
+    .t-energy { --tone: var(--energy); }
+
+    /* The beams run from inside the module's top edge (hidden behind it) up to each card */
+    .proj { position: relative; padding-top: calc(18 * var(--u)); }
+    .beams {
+      position: absolute; z-index: 1; left: 0; top: 0;
+      width: 100%; height: calc(18 * var(--u) + 6 * var(--u));
+      overflow: visible; pointer-events: none; stroke: none;
+    }
+    .beam { transition: opacity 240ms ease; }
+    .beam g { transform-origin: 170px 100px; }
+
+    .product { position: relative; z-index: 2; }
+    .product::after {           /* its shadow on the floor */
+      content: ""; position: absolute; z-index: -1; left: 10%; right: 10%; bottom: -12px; height: 22px;
+      background: radial-gradient(50% 50% at 50% 50%, rgb(0 0 0 / 0.75), transparent 75%);
+    }
+    .product img { width: 100%; height: auto; }
+
+    .film {
+      display: flex; align-items: center; justify-content: center; gap: 12px;
+      min-height: 58px; margin-top: 34px; padding: 8px 22px;
+      border-radius: 999px;
+      background: var(--brand);
+      color: #03140A;
+      font: 600 17px/1 var(--display);
+      letter-spacing: -0.01em;
+      box-shadow: 0 10px 30px -12px rgb(27 203 133 / 0.6);
+      transition: transform 160ms var(--ease), filter 160ms ease;
+    }
+    .film span { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #03140A; color: var(--mid); }
+    .film svg { width: 12px; height: 12px; margin-left: 2px; fill: currentColor; stroke: none; }
+
+    /* ---------- Sections ---------- */
+    .block { margin-top: 44px; }
+    .block h2 { margin: 0 4px 14px; font: 600 15px/1.2 var(--display); letter-spacing: -0.01em; color: var(--ink-2); }
+
+    /* Pitch deck */
+    .deck {
+      position: relative; display: flex; flex-direction: column; justify-content: flex-end;
+      min-height: 240px; padding: 20px 22px; overflow: hidden;
+      border-radius: 22px; background: var(--raise); isolation: isolate;
+      box-shadow: inset 0 0 0 1px var(--line);
+      transition: transform 160ms var(--ease);
+    }
+    .deck img { position: absolute; z-index: -2; inset: 0 0 auto; width: 100%; height: 80%; object-fit: cover; object-position: 50% 40%; transition: transform 600ms var(--ease); }
+    .deck::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(to bottom, rgb(13 25 19 / 0) 28%, rgb(13 25 19 / 0.88) 62%, var(--raise) 80%); }
+    .deck b { display: flex; align-items: center; justify-content: space-between; gap: 12px; font: 600 22px/1.2 var(--display); letter-spacing: -0.025em; }
+    .deck b svg { flex: none; width: 20px; height: 20px; color: var(--mid); transition: transform 200ms var(--ease); }
+    .deck span { margin-top: 4px; font-size: 15px; color: var(--ink-2); }
+
+    /* Lists */
+    .links { border-radius: 20px; background: var(--raise); box-shadow: inset 0 0 0 1px var(--line); overflow: hidden; }
+    .links + .links { margin-top: 10px; }
+    .links li + li { border-top: 1px solid var(--line); }
+    .links a { display: flex; align-items: center; gap: 14px; min-height: 72px; padding: 12px 16px 12px 12px; transition: background-color 160ms ease; }
+    .links a:focus-visible { outline-offset: -2px; border-radius: 20px; }
+    .links div { flex: 1; min-width: 0; }
+    .links b { display: block; font-size: 16px; line-height: 1.3; font-weight: 600; }
+    .links div span { display: block; font-size: 14px; line-height: 1.35; color: var(--ink-2); overflow-wrap: anywhere; }
+    .tile { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 14px; background: var(--raise-2); color: var(--mid); }
+    .tile.photo { background: #FFF; }
+    .tile img { width: 40px; height: 40px; object-fit: contain; }
+    .tile svg { width: 22px; height: 22px; stroke-width: 1.8; }
+    .go { flex: none; width: 18px; height: 18px; color: var(--ink-2); transition: transform 200ms var(--ease), color 160ms ease; }
+
+    /* Footer: share */
+    .foot { display: flex; justify-content: center; margin-top: 36px; }
+    .share {
+      display: flex; align-items: center; gap: 8px;
+      height: 44px; padding: 0 18px 0 16px;
+      border: 0; border-radius: 999px;
+      background: var(--raise-2); color: var(--ink);
+      font: 600 14px/1 var(--display); cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 160ms ease, transform 160ms var(--ease);
+    }
+    .share svg { width: 17px; height: 17px; }
+    .share.is-done { background: var(--mid); color: #03140A; }
+
+    /* ---------- Feedback ---------- */
+    .film:active, .deck:active, .feats a:active, .share:active { transform: scale(0.98); }
+    .links a:active { background: var(--raise-2); }
+    /* Touching a feature leaves only its own beam lit */
+    .feats:has(.t-fire:is(:active, :focus-visible)) ~ .proj .beam:not(.b-fire),
+    .feats:has(.t-guard:is(:active, :focus-visible)) ~ .proj .beam:not(.b-guard),
+    .feats:has(.t-energy:is(:active, :focus-visible)) ~ .proj .beam:not(.b-energy) { opacity: 0.12; }
+    @media (hover: hover) and (pointer: fine) {
+      .film:hover { filter: brightness(1.08); }
+      .feats a:hover { transform: translateY(-3px); }
+      .feats:has(.t-fire:hover) ~ .proj .beam:not(.b-fire),
+      .feats:has(.t-guard:hover) ~ .proj .beam:not(.b-guard),
+      .feats:has(.t-energy:hover) ~ .proj .beam:not(.b-energy) { opacity: 0.12; }
+      .links a:hover { background: var(--raise-2); }
+      .links a:hover .go { transform: translateX(3px); color: var(--mid); }
+      .deck:hover img { transform: scale(1.03); }
+      .deck:hover b svg { transform: translateX(3px); }
+      .share:hover { background: #1B2D23; }
+    }
+
+    /* ---------- One entrance: the module switches its three features on ---------- */
+    @media (prefers-reduced-motion: no-preference) {
+      .beam g { animation: project 800ms var(--ease) both; }
+      .b-fire g { animation-delay: 300ms; }
+      .b-guard g { animation-delay: 450ms; }
+      .b-energy g { animation-delay: 600ms; }
+      .feats a::after { animation: lit 600ms ease both; }
+      .feats li:nth-child(1) a::after { animation-delay: 650ms; }
+      .feats li:nth-child(2) a::after { animation-delay: 800ms; }
+      .feats li:nth-child(3) a::after { animation-delay: 950ms; }
+    }
+    @keyframes project { from { opacity: 0; transform: scaleY(0.1); } }
+    @keyframes lit { from { opacity: 0; } }
+
+    /* ---------- Desktop: hero on the left, links on the right ---------- */
+    @media (min-width: 960px) and (min-height: 560px) {
+      .page {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+        column-gap: 64px;
+        align-items: center;
+        max-width: 1160px;
+        min-height: 100svh;
+        padding: 48px;
+      }
+      .intro { align-self: center; }
+      .lockup { justify-content: flex-start; }
+      .hero { text-align: left; }
+      .hero { margin-top: 32px; }
+      .hero h1 { font-size: 46px; }
+      .stage { max-width: 500px; margin-top: 26px; }
+      .film { margin-top: 28px; }
+      .film { justify-self: start; display: inline-flex; }
+      .side .block:first-child { margin-top: 0; }
+    }
+
+    /* ---------- Small phones ---------- */
+    @media (max-width: 374px) {
+      .lockup { gap: 12px; }
+      .rw img { width: 34px; height: 34px; }
+      .rw b { font-size: 23px; }
+      .ilmu-logo { font-size: 19px; }
+      .feats { gap: 8px; }
+      .feats a { padding: 14px 10px 12px; font-size: 13px; }
+      .feats .art { width: 54px; height: 54px; }
+      .feats .art img { width: 46px; height: 46px; }
+      .links a { gap: 11px; padding: 10px 12px 10px 10px; }
+      .tile { width: 42px; height: 42px; }
+      .tile img { width: 34px; height: 34px; }
+    }
+    @media (max-width: 330px) { .go { display: none; } }
+
+    @media (forced-colors: active) {
+      .rw b { background: none; color: CanvasText; }
+      .feats a, .film, .deck, .links { border: 1px solid CanvasText; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; }
+      .page :is(a, button):is(:hover, :active), .page a:hover :is(img, svg) { transform: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+
+    <div class="intro">
+      <header>
+        <div class="lockup">
+          <span class="rw"><img src="icon.webp" width="192" height="192" alt=""><b>reWatt</b></span>
+          <span class="x" aria-hidden="true"></span>
+          <span class="ilmu-logo" role="img" aria-label="ILMUcode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="butt" stroke-dasharray="2.356 2.356" /><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 5.4a6.6 6.6 0 1 0 0 13.2a6.6 6.6 0 1 0 0-13.2zM12 9.3a2.7 2.7 0 1 1 0 5.4a2.7 2.7 0 1 1 0-5.4z" /></svg><span class="ilmu-word" aria-hidden="true"><b>ILMU</b>code</span></span>
+        </div>
+      </header>
+
+      <section class="hero">
+        <h1>Giving old phones a second life.</h1>
+        <div class="stage">
+          <h2 class="sr-only">App demo videos</h2>
+          <ul class="feats">
+            <li><a class="t-fire" href="https://drive.google.com/file/d/1D5Ikb9wJVIfUY4qT2zOhr_Z4yc4ERa4x/view">
+              <span class="art"><img src="fire-alarm.webp" width="200" height="200" alt=""></span>
+              <span class="name">Fire alarm</span>
+              <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16l14-8z" /></svg><span class="sr-only"> demo video</span></span></a></li>
+            <li><a class="t-guard" href="https://drive.google.com/file/d/12kiUJlbJH2OGelLvhLfvg9352WNgYRdD/view">
+              <span class="art"><img src="security-camera.webp" width="200" height="200" alt=""></span>
+              <span class="name">Security camera</span>
+              <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16l14-8z" /></svg><span class="sr-only"> demo video</span></span></a></li>
+            <li><a class="t-energy" href="https://drive.google.com/file/d/1R0H2Dg7sKZ-nrVYzAc4Cc5LWtpFKwWXT/view">
+              <span class="art"><img src="energy.webp" width="200" height="200" alt=""></span>
+              <span class="name">AI energy saving</span>
+              <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16l14-8z" /></svg><span class="sr-only"> demo video</span></span></a></li>
+          </ul>
+
+          <!-- viewBox x: 0–300 is the stage width. The module's top edge spans 97–242 (centre 170);
+               the beams end below y=75, which is where that edge sits, so they start behind it. -->
+          <div class="proj">
+            <svg class="beams" viewBox="0 0 300 100" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="gf" gradientUnits="userSpaceOnUse" x1="0" y1="100" x2="0" y2="0"><stop offset=".2" stop-color="#FF7A45" stop-opacity=".62" /><stop offset="1" stop-color="#FF7A45" stop-opacity=".06" /></linearGradient>
+                <linearGradient id="gg" gradientUnits="userSpaceOnUse" x1="0" y1="100" x2="0" y2="0"><stop offset=".2" stop-color="#5AA6FF" stop-opacity=".62" /><stop offset="1" stop-color="#5AA6FF" stop-opacity=".06" /></linearGradient>
+                <linearGradient id="ge" gradientUnits="userSpaceOnUse" x1="0" y1="100" x2="0" y2="0"><stop offset=".2" stop-color="#2BD483" stop-opacity=".62" /><stop offset="1" stop-color="#2BD483" stop-opacity=".06" /></linearGradient>
+              </defs>
+              <g class="beam b-fire"><g><polygon points="22,0 72,0 158,100 146,100" fill="url(#gf)" /></g></g>
+              <g class="beam b-guard"><g><polygon points="125,0 175,0 176,100 164,100" fill="url(#gg)" /></g></g>
+              <g class="beam b-energy"><g><polygon points="228,0 278,0 194,100 182,100" fill="url(#ge)" /></g></g>
+            </svg>
+            <div class="product">
+              <img src="product.webp" width="1000" height="384" alt="The reWatt module on the back of an old phone">
+            </div>
+          </div>
+        </div>
+        <a class="film" href="https://youtu.be/ypKWSwpZTBU">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v16l14-8z" /></svg></span>Watch the video
+        </a>
+      </section>
+    </div>
+
+    <div class="side">
+      <section class="block">
+        <a class="deck" href="../">
+          <img src="impact.webp" width="1200" height="675" alt="">
+          <b>Pitch deck <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg></b>
+          <span>Planet cannot be separated from the people.</span>
+        </a>
+        <ul class="links" style="margin-top:10px">
+          <li><a href="https://www.rewatt.my/">
+            <span class="tile photo"><img src="dashboard.webp" width="176" height="120" alt=""></span>
+            <div><b>Campus dashboard</b><span>Energy across Universiti Malaya</span></div>
+            <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+          </a></li>
+          <li><a href="https://drive.google.com/file/d/14Ec5u5gZhRMkVn44cUqDfk5ZLsZnTM63/view">
+            <span class="tile photo"><img src="inside.webp" width="109" height="176" alt=""></span>
+            <div><b>User manual</b><span>PDF on Google Drive</span></div>
+            <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+          </a></li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2 class="sr-only">Contact</h2>
+        <ul class="links">
+          <li><a href="mailto:tankeat0613@gmail.com">
+            <span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.5h17v13h-17zM4 6.5l8 6.5 8-6.5" /></svg></span>
+            <div><b>Email</b><span>tankeat0613@<wbr>gmail.com</span></div>
+            <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+          </a></li>
+          <li><a href="tel:+601155250616">
+            <span class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h4l2 5-2.5 1.5a11 11 0 0 0 5.5 5.5l1.5-2.5 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5.5a2 2 0 0 1 2-2z" /></svg></span>
+            <div><b>Phone</b><span>011-55250616</span></div>
+            <svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>
+          </a></li>
+        </ul>
+      </section>
+
+      <footer class="foot">
+        <button class="share" id="share" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 7.5 12 3.5l4 4M6 11.5H5v9h14v-9h-1" /></svg>
+          <span id="share-label" aria-live="polite">Share</span>
+        </button>
+      </footer>
+    </div>
+
+  </main>
+
+  <script>
+    // iOS Safari only shows :active (press feedback) once something listens for touches.
+    document.addEventListener('touchstart', () => {}, { passive: true });
+
+    // Share sheet on phones; copies the address everywhere else.
+    const url = document.querySelector('link[rel=canonical]').href;
+    const button = document.getElementById('share');
+    const label = document.getElementById('share-label');
+    let timer;
+    const say = (text) => {
+      label.textContent = text;
+      button.classList.add('is-done');
+      clearTimeout(timer);
+      timer = setTimeout(() => { label.textContent = 'Share'; button.classList.remove('is-done'); }, 2000);
+    };
+    button.addEventListener('click', async () => {
+      if (navigator.share && matchMedia('(pointer: coarse)').matches) {
+        try { await navigator.share({ title: 'reWatt', url }); return; }
+        catch (err) { if (err.name === 'AbortError') return; }
+      }
+      try { await navigator.clipboard.writeText(url); say('Copied'); }
+      catch { prompt('Copy this link:', url); }
+    });
+  </script>
+</body>
+
+</html>
