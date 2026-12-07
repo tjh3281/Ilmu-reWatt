@@ -12,13 +12,13 @@
 </p>
 
 <p align="center">
-  <a href="#quick-start">Build the app</a> ·
-  <a href="https://junonnnnn.github.io/reWatt-deck/">Pitch deck</a> ·
-  <a href="https://youtu.be/bYOACL3d3RM">Watch on YouTube</a> ·
-  <a href="docs/user-manual/reWatt-User-Manual.pdf">User manual</a> ·
-  <a href="#the-rewatt-module">Hardware</a> ·
-  <a href="#mqtt-integration">MQTT integration</a> ·
-  <a href="https://tjh3281.github.io/Ilmu-reWatt/links/">All links</a>
+  <a href="#quick-start">🛠️ Build the app</a> ·
+  <a href="https://junonnnnn.github.io/reWatt-deck/">📊 Pitch deck</a> ·
+  <a href="https://youtu.be/bYOACL3d3RM">▶️ Watch on YouTube</a> ·
+  <a href="docs/user-manual/reWatt-User-Manual.pdf">📖 User manual</a> ·
+  <a href="#the-rewatt-module">🔌 Hardware</a> ·
+  <a href="#mqtt-integration">📡 MQTT integration</a> ·
+  <a href="https://tjh3281.github.io/Ilmu-reWatt/links/">🔗 All links</a>
 </p>
 
 <p align="center">
