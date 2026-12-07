@@ -9,7 +9,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>reWatt links</title>
-  <meta name="description" content="Watch the reWatt video, see the pitch deck, try the app demos and read the user manual.">
+  <meta name="description" content="Watch the reWatt video, see the pitch deck, try the app demos, download the Android app and read the user manual.">
   <meta name="theme-color" content="#06100B">
   <link rel="canonical" href="https://tjh3281.github.io/Ilmu-reWatt/links/">
   <link rel="icon" href="../assets/images/rewatt-app-icon.png">
@@ -183,6 +183,35 @@
     .block { margin-top: 44px; }
     .block h2 { margin: 0 4px 14px; font: 600 15px/1.2 var(--display); letter-spacing: -0.01em; color: var(--ink-2); }
 
+    /* Download the app: the one action on the page that is ours to hand over, so it gets the brand light */
+    .get {
+      display: flex; align-items: center; gap: 14px;
+      min-height: 84px; padding: 14px 14px 14px 12px;
+      border-radius: 22px;
+      background: linear-gradient(to bottom, var(--raise-2), var(--raise));
+      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--mid) 45%, transparent),
+                  0 18px 36px -18px rgb(27 203 133 / 0.55);
+      transition: transform 160ms var(--ease);
+    }
+    .get .tile {             /* the app's own launcher icon, as it will look on the phone */
+      width: 52px; height: 52px; border-radius: 22.5%; overflow: hidden; background: none;
+      box-shadow: 0 6px 16px -6px rgb(27 203 133 / 0.55);
+    }
+    .get .tile img { width: 100%; height: 100%; object-fit: cover; }
+    .get div { flex: 1; min-width: 0; }
+    .get b { display: block; font: 600 17px/1.25 var(--display); letter-spacing: -0.01em; }
+    .get div span { display: block; margin-top: 2px; font-size: 14px; line-height: 1.35; color: var(--ink-2); }
+    .get .dl {
+      flex: none; display: grid; place-items: center;
+      width: 40px; height: 40px; border-radius: 50%;
+      background: color-mix(in srgb, var(--mid) 16%, transparent);
+      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--mid) 55%, transparent);
+      color: var(--mid);
+      transition: transform 200ms var(--ease), background-color 160ms ease;
+    }
+    .get .dl svg { width: 18px; height: 18px; stroke-width: 2.2; }
+    .get-note { margin: 10px 6px 0; font-size: 13px; line-height: 1.4; color: var(--ink-2); }
+
     /* Pitch deck */
     .deck {
       position: relative; display: flex; flex-direction: column; justify-content: flex-end;
@@ -227,7 +256,7 @@
     .share.is-done { background: var(--mid); color: #03140A; }
 
     /* ---------- Feedback ---------- */
-    .film:active, .deck:active, .feats a:active, .share:active { transform: scale(0.98); }
+    .film:active, .deck:active, .get:active, .feats a:active, .share:active { transform: scale(0.98); }
     .links a:active { background: var(--raise-2); }
     /* Touching a feature leaves only its own beam lit */
     .feats:has(.t-fire:is(:active, :focus-visible)) ~ .proj .beam:not(.b-fire),
@@ -242,6 +271,7 @@
       .links a:hover { background: var(--raise-2); }
       .links a:hover .go { transform: translateX(3px); color: var(--mid); }
       .deck:hover img { transform: scale(1.03); }
+      .get:hover .dl { transform: translateY(2px); background: color-mix(in srgb, var(--mid) 26%, transparent); }
       .deck:hover b svg { transform: translateX(3px); }
       .share:hover { background: #1B2D23; }
     }
@@ -269,7 +299,7 @@
         align-items: center;
         max-width: 1160px;
         min-height: 100svh;
-        padding: 48px;
+        padding: 40px 48px;
       }
       .intro { align-self: center; }
       .lockup { justify-content: flex-start; }
@@ -280,6 +310,11 @@
       .film { margin-top: 28px; }
       .film { justify-self: start; display: inline-flex; }
       .side .block:first-child { margin-top: 0; }
+      /* The download card made the column taller: tighten it so the page still fits one screen */
+      .side .block { margin-top: 28px; }
+      .deck { min-height: 200px; }
+      .get-note { display: none; }   /* on a computer the note is noise; the card already says Android */
+      .foot { margin-top: 24px; }
     }
 
     /* ---------- Small phones ---------- */
@@ -300,7 +335,7 @@
 
     @media (forced-colors: active) {
       .rw b { background: none; color: CanvasText; }
-      .feats a, .film, .deck, .links { border: 1px solid CanvasText; }
+      .feats a, .film, .deck, .get, .links { border: 1px solid CanvasText; }
     }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; }
@@ -365,6 +400,18 @@
     </div>
 
     <div class="side">
+      <section class="block">
+        <h2 class="sr-only">Get the app</h2>
+        <!-- The APK is too big for the repo (GitHub's 100 MB file limit), so it lives on the latest
+             GitHub Release as ReWatt.apk; this address always points at the newest one. -->
+        <a class="get" href="https://github.com/tjh3281/Ilmu-reWatt/releases/latest/download/ReWatt.apk" type="application/vnd.android.package-archive">
+          <span class="tile"><img src="icon.webp" width="192" height="192" alt=""></span>
+          <div><b>Download the app</b><span>Android 8.0+ · APK · 129 MB</span></div>
+          <span class="dl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14" /></svg></span>
+        </a>
+        <p class="get-note">Open the file once it downloads. If Android asks, allow your browser to install apps.</p>
+      </section>
+
       <section class="block">
         <a class="deck" href="../">
           <img src="impact.webp" width="1200" height="675" alt="">
