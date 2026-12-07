@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">REWATT</string>
+    <string name="usb_notification_channel">Pautan penderia</string>
+    <string name="usb_notification_title">Pautan penderia REWATT aktif</string>
+    <string name="usb_notification_text">Mendengar telemetri ESP32-C6 melalui USB.</string>
+    <string name="perception_notification_channel">Tangkapan latar belakang</string>
+    <string name="perception_notification_title">REWATT sedang memantau bilik ini</string>
+    <string name="perception_notification_text">Menangkap satu bingkai setiap 10 minit untuk menjejak penghunian dan penggunaan tenaga.</string>
+    <string name="energy_alert_channel">Peringatan tenaga</string>
+    <string name="energy_alert_title">Lampu masih menyala dalam bilik kosong</string>
+    <string name="energy_alert_text">Tiada sesiapa di sini tetapi lampu/penyaman udara masih hidup. Sila matikannya untuk menjimatkan tenaga.</string>
+    <string name="energy_alert_done">Selesai</string>
+    <string name="energy_alert_snooze">Tunda 5 min</string>
+    <string name="now_action_notif_channel">Tindakan tenaga</string>
+    <string name="now_action_notif_title">Tindakan tenaga diperlukan</string>
+    <string name="scheduled_action_notif_channel">Tindakan berjadual</string>
+
+    <!-- Bottom navigation + sub-tabs -->
+    <string name="nav_live">LANGSUNG</string>
+    <string name="nav_analytic">Analitik</string>
+    <string name="nav_capture">Tangkap</string>
+    <string name="nav_setting">Tetapan</string>
+    <string name="subtab_overview">Ringkasan</string>
+    <string name="subtab_manage">Urus</string>
+    <string name="toggle_action">Tindakan</string>
+    <string name="toggle_data">Data</string>
+
+    <!-- Section headers -->
+    <string name="dash_activity">AKTIVITI</string>
+    <string name="weather_title">CUACA LUAR</string>
+    <string name="ac_suggestion_title">CADANGAN TENAGA PENYAMAN</string>
+    <string name="waste_title">TENAGA TERBAZIR SEMALAM</string>
+
+    <!-- Settings -->
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_title">Tetapan</string>
+    <string name="settings_device_setup">Persediaan Peranti</string>
+    <string name="settings_your_space">Ruang Anda</string>
+    <string name="settings_profile">Profil</string>
+    <string name="settings_phone_mode">Mod Telefon</string>
+    <string name="settings_connection">Sambungan</string>
+    <string name="settings_system_status">Status sistem</string>
+
+    <!-- Metric card titles -->
+    <string name="m_ac_lights">Penyaman &amp; Lampu</string>
+    <string name="m_temperature">Suhu</string>
+    <string name="m_humidity">Kelembapan</string>
+    <string name="m_session_ends">Sesi tamat</string>
+    <string name="m_top_sound">Bunyi utama</string>
+    <string name="m_camera">Kamera</string>
+    <string name="m_people_detected">Orang dikesan</string>
+    <string name="m_room_light">Cahaya bilik</string>
+    <string name="m_exposure">Pendedahan</string>
+
+    <string name="m_occupancy">Penghunian</string>
+    <string name="occ_ppl">%1$d orang</string>
+    <string name="occ_detected">Dikesan</string>
+    <string name="occ_empty">Kosong</string>
+
+    <!-- AC/Lights chip states -->
+    <string name="ac_state_off">MATI</string>
+    <string name="ac_state_on">HIDUP</string>
+    <string name="ac_state_cool_plus">SEJUK +</string>
+    <string name="ac_state_cool_minus">SEJUK -</string>
+
+    <!-- AC energy suggestion bullets -->
+    <string name="adv_start_ac">Hidupkan AC pada %1$s</string>
+    <string name="adv_target_setpoint">Suhu sasaran %1$s °C</string>
+    <string name="adv_occupancy">Penghunian: %1$d orang (%2$s)</string>
+    <string name="adv_reason">Sebab: %1$s</string>
+    <string name="occlvl_occupied">dihuni</string>
+    <string name="occlvl_likely_occupied">berkemungkinan dihuni</string>
+    <string name="occlvl_unclear">tidak jelas</string>
+    <string name="occlvl_likely_empty">berkemungkinan kosong</string>
+
+    <!-- Action / Analytics -->
+    <string name="label_now">SEKARANG</string>
+    <string name="sched_today_schedule">Jadual hari ini</string>
+    <string name="sched_full_day_schedule">Jadual sepanjang hari</string>
+    <string name="day_yesterday">Semalam</string>
+    <string name="day_today">Hari ini</string>
+    <string name="day_tomorrow">Esok</string>
+    <string name="day_plus2">+2 Hari</string>
+
+    <!-- Weekly / daily occupancy -->
+    <string name="analytics_weekly_title">Corak penghunian mingguan</string>
+    <string name="history_title">Sejarah</string>
+    <string name="history_empty">Tiada sejarah lagi</string>
+    <string name="history_empty_desc">Sejarah mingguan akan muncul setelah penderia mengumpul data penghunian yang mencukupi untuk ruang ini.</string>
+    <string name="analytics_no_history">Tiada sejarah penderia lagi</string>
+    <string name="analytics_no_history_desc">Jalankan penderia untuk mengumpul data penghunian untuk dewan ini.</string>
+    <string name="analytics_daily_pattern">%1$s — corak harian</string>
+    <string name="analytics_peak">Puncak: %1$d orang</string>
+
+    <!-- Class schedule -->
+    <string name="sched_title">Jadual Kelas</string>
+    <string name="sched_no_data">Tiada data kelas lagi</string>
+    <string name="sched_no_data_desc">Jadual kelas akan muncul setelah penderia mengumpul data penghunian yang mencukupi untuk dewan ini.</string>
+    <string name="sched_estimated">anggaran</string>
+    <string name="sched_from_data">daripada data penghunian</string>
+    <string name="sched_ph">CK</string>
+    <string name="sched_public_holiday">Cuti Umum — Tiada Kelas</string>
+    <string name="sched_estimated_note">Memaparkan jadual anggaran — pengesanan kelas akan bertambah baik apabila data penderia melebihi 2 minggu.</string>
+    <string name="sched_no_breaks">Tiada rehat dijadualkan</string>
+    <string name="sched_weekend">Tiada kelas — hujung minggu</string>
+    <string name="sched_break">Rehat %1$02d:%2$02d–%3$02d:%4$02d</string>
+
+    <string-array name="day_names_full">
+        <item>Isnin</item><item>Selasa</item><item>Rabu</item><item>Khamis</item>
+        <item>Jumaat</item><item>Sabtu</item><item>Ahad</item>
+    </string-array>
+    <string-array name="sched_day_labels">
+        <item>ISN</item><item>SEL</item><item>RAB</item><item>KHA</item>
+        <item>JUM</item><item>SAB</item><item>AHD</item>
+    </string-array>
+
+    <!-- Setup guide -->
+    <string name="setup_title">Panduan Persediaan Penderia</string>
+    <string name="setup_skip">Langkau</string>
+    <string name="setup_back">Kembali</string>
+    <string name="setup_next">Seterusnya</string>
+    <string name="setup_done">Selesai</string>
+    <string name="setup_step_counter">%1$d / %2$d</string>
+    <string name="setup_s1_title">1. Benarkan Kamera &amp; Lokasi</string>
+    <string name="setup_s1_body">reWatt menggunakan kamera untuk mengesan siapa yang berada di dalam bilik, dan lokasi untuk mendapatkan cuaca luar bagi nasihat tenaga.</string>
+    <string name="setup_perm_camera">Kamera</string>
+    <string name="setup_perm_location">Lokasi</string>
+    <string name="setup_allowed">Dibenarkan</string>
+    <string name="setup_not_allowed">Tidak dibenarkan</string>
+    <string name="setup_allow_permissions">Benarkan Kebenaran</string>
+    <string name="setup_s2_title">2. Matikan Penjimat Bateri untuk reWatt</string>
+    <string name="setup_s2_body">Telefon anda mungkin menjeda aplikasi untuk menjimatkan bateri. Matikan Pengoptimuman Bateri supaya reWatt terus berjalan pada setiap masa — walaupun skrin dimatikan.</string>
+    <string name="setup_batt_off">Mod penjimat bateri dimatikan — bagus!</string>
+    <string name="setup_batt_on">Mod penjimat bateri hidup — tetapkan ke Mati!</string>
+    <string name="setup_allow_always_on">Buka tetapan penjimat bateri</string>
+    <string name="setup_s3_title">4. Pasang Telefon Penderia</string>
+    <string name="setup_s3_body">Gunakan pelekap dinding dalam kit untuk memasang telefon ini pada dinding atau permukaan logam. Halakan kamera ke tengah bilik.</string>
+    <string name="setup_mount_photo">Foto pelekap — akan datang</string>
+    <string name="setup_s3_tip1">Pasang pelekap pada paras bahu atau lebih tinggi.</string>
+    <string name="setup_s3_tip2">Pastikan kamera menghadap kawasan tempat duduk.</string>
+    <string name="setup_s3_tip3">Pastikan lensa bersih — tiada pita atau penutup padanya.</string>
+    <string name="setup_s3_tip4">Pasangkan pengecas supaya telefon kekal berkuasa.</string>
+    <string name="setup_s4_title">5. Semak Paparan Penderia</string>
+    <string name="setup_s4_body">Minta orang dengan telefon Admin membuka tab Tangkap dan pilih dewan anda. Mereka akan mengesahkan kamera dapat melihat keseluruhan bilik dengan jelas.</string>
+    <string name="setup_example_view">Contoh paparan — akan datang</string>
+    <string name="setup_s4_tip1">Keseluruhan bilik patut kelihatan — tiada titik buta.</string>
+    <string name="setup_s4_tip2">Elakkan menghala ke sumber cahaya terang.</string>
+    <string name="setup_s4_tip3">Jika sudut salah, laraskan semula pelekap dan semak lagi.</string>
+    <string name="setup_s5_title">6. Namakan Ruang Anda</string>
+    <string name="setup_s5_body">Beri penderia ini nama — cth. bilik, dewan komuniti atau kawasan kediaman yang dipantau.</string>
+    <string name="setup_space_name">Nama ruang</string>
+    <string name="setup_space_name_hint">cth. Room1, Ruang tamu, Dewan komuniti</string>
+    <string name="setup_s6_title">7. Anda Sudah Sedia!</string>
+    <string name="setup_s6_body">Semuanya sedia. reWatt kini akan memerhati bilik dan membantu mengurus tenaga secara automatik. Anda boleh kembali ke panduan ini bila-bila masa dari tab Tetapan.</string>
+    <string name="setup_complete">Persediaan selesai</string>
+    <string name="setup_complete_desc">Ketik Selesai untuk mula menggunakan reWatt.</string>
+    <string name="setup_camera_needed">Kebenaran kamera diperlukan untuk menunjukkan paparan langsung</string>
+
+    <!-- Capture tab -->
+    <string name="capture_your_space">Ruang yang dipantau anda</string>
+    <string name="capture_interface">Antara muka tangkapan</string>
+    <string name="capture_live_sensor">Data Penderia Langsung</string>
+    <string name="capture_need_access">Perlu akses</string>
+    <string name="capture_upload">Muat naik</string>
+    <string name="capture_stop">Berhenti</string>
+    <string name="capture_start">Mula</string>
+    <string name="capture_capture_now">Tangkap sekarang</string>
+    <string name="capture_no_frame">Tiada bingkai ditangkap lagi</string>
+    <string name="capture_recording">Merakam audio…  %1$ds / %2$ds</string>
+    <string name="capture_people_detected">Orang dikesan</string>
+    <string name="sensor_environmental">Persekitaran (SHT30)</string>
+    <string name="sensor_radar">Radar (LD2412)</string>
+    <string name="sensor_presence">Kehadiran</string>
+    <string name="sensor_clear">Bersih</string>
+    <string name="sensor_distance">Jarak</string>
+    <string name="sensor_temp">Suhu</string>
+    <string name="sensor_radar_state">Keadaan Radar</string>
+    <string name="sensor_moving_target">Sasaran Bergerak</string>
+    <string name="sensor_stationary_target">Sasaran Pegun</string>
+    <string name="sensor_moving">Bergerak</string>
+    <string name="sensor_stationary">Pegun</string>
+    <string name="sensor_moving_energy">Tenaga Bergerak (≥%1$d = orang)</string>
+    <string name="sensor_stationary_energy">Tenaga Pegun (≥%1$d = orang)</string>
+    <string name="sensor_connect_otg">Sambung penderia melalui kabel OTG untuk melihat data langsung</string>
+    <string name="sensor_waiting_packet">Menunggu paket radar</string>
+    <string name="sensor_scan">Imbas</string>
+    <string name="radar_no_target">Tiada Sasaran</string>
+    <string name="radar_moving">Bergerak</string>
+    <string name="radar_stationary">Pegun</string>
+    <string name="radar_both">Kedua-dua</string>
+    <string name="verdict_occupied">DIHUNI — seseorang berada di dalam bilik</string>
+    <string name="verdict_empty">KOSONG — tiada sesiapa dikesan</string>
+    <string name="verdict_waiting">MENUNGGU — tiada data penderia</string>
+    <string name="db_database">Pangkalan Data</string>
+    <string name="db_recent_captures">Tangkapan Terkini</string>
+    <string name="db_no_captures">Tiada tangkapan lagi — mulakan penderia untuk bermula.</string>
+    <string name="db_packet_health">Kesihatan paket</string>
+    <string name="db_firestore_sync">Penyegerakan Firestore</string>
+    <string name="db_gemini_activity">Aktiviti Gemini</string>
+    <string name="sync_synced">Disegerak</string>
+    <string name="sync_syncing">Menyegerak…</string>
+    <string name="sync_failed">Gagal</string>
+    <string name="sync_config_missing">Konfigurasi hilang</string>
+    <string name="sync_idle">Melahu</string>
+    <string name="settings_setup_guide">Panduan Persediaan</string>
+    <string name="settings_setup_guide_desc">Kebenaran, pelekap &amp; paparan kamera</string>
+
+    <!-- Weather card -->
+    <string name="weather_current_conditions">Keadaan semasa</string>
+    <string name="weather_outdoor_temp">Suhu</string>
+    <string name="weather_outdoor_rh">Kelembapan</string>
+    <string name="weather_delta_indoor">Δ vs dalaman</string>
+
+    <!-- Buttons -->
+    <string name="btn_capture">Tangkap</string>
+    <string name="btn_open">Buka</string>
+    <string name="btn_refresh">Muat semula</string>
+    <string name="btn_loading">Memuatkan…</string>
+    <string name="error_try_again">Cuba lagi</string>
+    <string name="btn_sign_out">Log Keluar</string>
+    <string name="btn_delete_account">Padam Akaun</string>
+    <string name="btn_dismiss">Tutup</string>
+    <string name="btn_suggest_action">Cadangkan tindakan</string>
+    <string name="btn_thinking">Sedang berfikir…</string>
+
+    <!-- Auth -->
+    <string name="auth_tagline_signin">Log masuk untuk teruskan</string>
+    <string name="auth_email">E-mel</string>
+    <string name="auth_password">Kata laluan</string>
+    <string name="auth_sign_in">Log Masuk</string>
+    <string name="auth_no_account">Tiada akaun? Daftar</string>
+    <string name="auth_create_account">Cipta Akaun</string>
+    <string name="auth_confirm_password">Sahkan Kata Laluan</string>
+    <string name="auth_passwords_no_match">Kata laluan tidak sepadan</string>
+    <string name="auth_have_account">Sudah ada akaun? Log Masuk</string>
+    <string name="auth_join">Sertai ReWatt</string>
+    <string name="auth_building">Bangunan</string>
+    <string name="auth_building_hint">cth. fsktm, foe, fass</string>
+
+    <!-- NOW-block action labels -->
+    <string name="now_label_keep_ac_on">Kekalkan penyaman udara</string>
+    <string name="now_label_turn_off_ac_lights">Matikan penyaman &amp; lampu</string>
+    <string name="now_label_turn_off_all">Matikan semua sistem</string>
+    <string name="now_label_set_ac">Tetapkan penyaman ke %1$d°C</string>
+    <string name="now_label_increase_cooling">Tingkatkan penyejukan</string>
+    <string name="now_label_maintain">Kekalkan tetapan semasa</string>
+    <string name="now_label_no_action">Tiada tindakan segera diperlukan</string>
+
+    <!-- NOW-block action reasons -->
+    <string name="now_reason_unexpected_occupancy">Penghunian luar jangka (%1$d orang dikesan)</string>
+    <string name="now_reason_no_class_until">Tiada kelas sehingga %1$02d:00</string>
+    <string name="now_reason_no_more_classes">Tiada lagi kelas hari ini</string>
+    <string name="now_reason_too_cold">Terlalu sejuk (THI %1$.1f) — naikkan suhu untuk jimat tenaga</string>
+    <string name="now_reason_temperature">Suhu ialah %1$.1f°C</string>
+    <string name="now_reason_class_in_session">Kelas sedang berlangsung (~%1$d dijangka)</string>
+    <string name="now_reason_weekend">Hujung minggu — tiada kelas dijadualkan</string>
+    <string name="now_reason_overnight">Waktu malam — tiada kelas sehingga 07:30</string>
+    <string name="now_reason_break_until">Waktu rehat sehingga %1$02d:%2$02d</string>
+    <string name="now_reason_normal_session">Sesi kelas biasa sedang berlangsung</string>
+    <string name="now_reason_room_empty">Bilik kelihatan kosong</string>
+    <!-- CCTV security camera -->
+    <string name="cctv_channel_intrusion">Amaran pencerobohan</string>
+    <string name="cctv_channel_status">Status CCTV</string>
+    <string name="cctv_alert_title">Amaran penceroboh</string>
+    <string name="cctv_alert_text">Orang tidak dikenali dikesan di %1$s</string>
+    <string name="cctv_alert_heading">AMARAN PENCEROBOH</string>
+    <string name="cctv_alert_reason">Wajah tidak dikenali (tidak diketahui atau bertopeng)</string>
+    <string name="cctv_alert_reason_score">Wajah tidak dikenali · padanan FAMILY terbaik %1$s</string>
+    <string name="cctv_dismiss">Tutup</string>
+    <string name="alarm_active">PENGGERA AKTIF</string>
+    <string name="alarm_started_label">BERMULA</string>
+    <string name="alarm_ringing_label">BERBUNYI</string>
+    <string name="alarm_captured">DIRAKAM</string>
+    <string name="alarm_embedding_stored">Embedding wajah disimpan untuk laporan polis</string>
+    <string name="alarm_management_alerted">Pihak pengurusan hartanah telah dimaklumkan</string>
+    <string name="recording_notice_title">Anda sedang dirakam</string>    <string name="recording_notice_text">Orang dikesan di %1$s · merakam untuk keselamatan</string>
+    <string name="alarm_started">Bermula %1$s · berbunyi %2$s</string>
+    <string name="cctv_resume_title">CCTV dijeda</string>
+    <string name="cctv_resume_text">Buka ReWatt untuk menyambung kamera keselamatan.</string>
+    <string name="cctv_deterrent_speech">Anda sedang dirakam</string>
+    <string name="sec_title">Kamera Keselamatan</string>
+    <string name="sec_subtitle">Gerakan radar → semak orang → semak wajah FAMILY.</string>
+    <string name="sec_armed">AKTIF</string>
+    <string name="preview_module_missing_title">Modul reWatt tidak disambung</string>
+    <string name="preview_module_missing_body">Pasang modul pada telefon ini untuk membaca suhu, kelembapan, pergerakan dan gas.</string>
+    <string name="sec_disarmed">TIDAK AKTIF</string>
+    <string name="sec_arm_desc_disarmed">Aktifkan apabila rumah kosong atau pada waktu malam.</string>
+    <string name="sec_arm_hint_no_faces">Daftar sekurang-kurangnya satu wajah FAMILY dalam Tetapan sebelum mengaktifkan.</string>
+    <string name="sec_arm_hint_radar">Modul radar tidak disambung — kamera tidak dapat mengesan gerakan.</string>
+    <string name="sec_status">Status langsung</string>
+    <string name="sec_phase_idle">Senggang</string>
+    <string name="sec_phase_motion">Gerakan dikesan</string>
+    <string name="sec_phase_grace">Gerakan tamat — ditutup dalam 5 s</string>
+    <string name="sec_recording">Merakam</string>
+    <string name="sec_torch">Lampu suluh hidup</string>
+    <string name="sec_last_check">Semakan terakhir</string>
+    <string name="sec_no_checks">Belum ada semakan</string>
+    <string name="sec_result_no_person">Tiada orang</string>
+    <string name="sec_result_no_face">Ada orang, tiada wajah</string>
+    <string name="sec_result_family">FAMILY</string>
+    <string name="sec_result_stranger">ORANG ASING</string>
+    <string name="sec_family_title">Orang berdaftar</string>
+    <string name="sec_family_count">%1$d orang · %2$d foto</string>
+    <string name="sec_register">Daftar seseorang</string>
+    <string name="sec_register_disarm_first">Nyahaktifkan untuk mendaftar wajah</string>
+    <string name="sec_clear_all">Padam semua</string>
+    <string name="sec_strictness">Ketegasan padanan</string>
+    <string name="sec_strictness_desc">Keserupaan kosinus mentah di mana wajah dikira FAMILY (keyakinan terkalibrasi mencapai 85\u0025). Lebih tinggi = lebih tegas: kurang padanan FAMILY yang salah, lebih banyak penggera palsu. Lalai 0.40.</string>
+    <string name="sec_test_alarm">Uji penggera penceroboh</string>
+    <string name="sec_storage">Storan: %1$s digunakan daripada 2 GB · disimpan hingga 7 hari</string>
+    <string name="sec_history">Sejarah peristiwa</string>
+    <string name="sec_history_empty">Belum ada peristiwa. Lawatan FAMILY dan pencetus kosong tidak disimpan.</string>
+    <string name="sec_delete">Padam</string>
+    <string name="sec_close">Tutup</string>
+    <string name="sec_clip_part">Klip %1$d</string>
+    <string name="sec_photos">Foto</string>
+    <string name="sec_report_title">LAPORAN INSIDEN</string>
+    <string name="sec_report_id">Laporan #%1$s</string>
+    <string name="sec_report_summary">Ringkasan</string>
+    <string name="sec_report_started">Bermula</string>
+    <string name="sec_report_duration">Tempoh</string>
+    <string name="sec_report_result">Keputusan</string>
+    <string name="sec_report_match">Padanan FAMILY terdekat</string>
+    <string name="sec_report_torch">Lampu suluh</string>
+    <string name="sec_report_alarm">Penggera dimatikan</string>
+    <string name="sec_report_sent">Dihantar ke pemantauan</string>
+    <string name="sec_report_evidence">Bukti</string>
+    <string name="sec_report_evidence_value">%1$d klip · %2$d foto · %3$s</string>
+    <string name="sec_report_yes">Ya</string>
+    <string name="sec_report_no">Tidak</string>
+    <string name="sec_report_used">Digunakan</string>
+    <string name="sec_report_not_used">Tidak digunakan</string>
+    <string name="sec_report_not_dismissed">Belum dimatikan</string>
+    <string name="sec_report_in_progress">Sedang berlaku</string>
+    <string name="sec_report_no_evidence">Tiada klip atau foto disimpan untuk peristiwa ini.</string>
+    <string name="sec_report_photo">Foto %1$d</string>
+    <string name="sec_report_delete_title">Padam laporan ini?</string>
+    <string name="sec_report_delete_body">Klip dan fotonya akan dipadam daripada telefon ini.</string>
+    <string name="sec_report_cancel">Batal</string>
+    <string name="sec_perm_fullscreen">Benarkan amaran skrin penuh supaya amaran merah boleh menghidupkan skrin.</string>
+    <string name="sec_perm_camera">Kebenaran kamera diperlukan untuk kamera keselamatan.</string>
+    <string name="sec_perm_mic">Mikrofon tidak dibenarkan — klip tidak akan berbunyi.</string>
+    <string name="sec_perm_fix">Betulkan</string>
+    <string name="sec_perm_battery">Pengoptimuman bateri hidup — telefon mungkin menjeda kamera keselamatan. Tetapkan ReWatt kepada Tanpa had / Jangan optimumkan.</string>
+    <string name="sec_phone_setup_title">Tetapan telefon untuk penggera</string>
+    <string name="sec_phone_setup_body">Sesetengah jenama telefon menghalang aplikasi daripada menghidupkan skrin atau berjalan di latar belakang. Buka tetapan aplikasi ReWatt dan benarkan yang berikut (nama berbeza mengikut jenama):</string>
+    <string name="sec_phone_setup_items">• Tunjuk pada skrin kunci\n• Tetingkap timbul / Papar di atas aplikasi lain\n• Mula automatik / Benarkan aktiviti latar belakang\n• Bateri: Tanpa had / Tiada sekatan</string>
+    <string name="sec_phone_setup_brands">Biasanya diperlukan pada Xiaomi, Redmi, POCO, OPPO, realme, OnePlus, vivo, Huawei, Honor dan Samsung. Pada Android asal (cth. Pixel) tiada tetapan tambahan diperlukan.</string>
+    <string name="sec_phone_setup_open">Buka tetapan</string>
+    <string name="sec_phone_setup_done">Selesai</string>
+    <string name="reg_title">Daftar seseorang</string>
+    <string name="reg_step">Gambar %1$d daripada %2$d</string>
+    <string name="reg_prompt_1">Pandang terus ke kamera</string>
+    <string name="reg_prompt_2">Pusingkan kepala sedikit ke kiri</string>
+    <string name="reg_prompt_3">Pusingkan kepala sedikit ke kanan</string>
+    <string name="reg_prompt_4">Dongakkan dagu sedikit</string>
+    <string name="reg_prompt_5">Tundukkan dagu sedikit</string>
+    <string name="reg_capture">Ambil</string>
+    <string name="reg_checking">Menyemak…</string>
+    <string name="reg_no_face">Tiada wajah dijumpai — ambil semula.</string>
+    <string name="reg_multi">Lebih daripada satu wajah — seorang sahaja pada satu masa.</string>
+    <string name="reg_small">Wajah terlalu kecil — dekatkan diri.</string>
+    <string name="reg_error">Model wajah gagal dimuatkan.</string>
+    <string name="reg_camera_error">Kamera tidak dapat dimulakan. Tutup aplikasi kamera lain, kemudian buka ini semula.</string>
+    <string name="reg_saved">Disimpan ✓</string>
+    <string name="reg_all_done">Orang ini telah didaftarkan.</string>
+    <string name="reg_another">Tambah orang lain</string>
+    <string name="reg_done">Selesai</string>
+    <string name="reg_title_person">Tambah foto: %1$s</string>
+    <string name="reg_name_prompt">Siapakah ini?</string>
+    <string name="reg_name_hint">Nama</string>
+    <string name="reg_next">Seterusnya</string>
+    <string name="reg_gallery">Tambah dari galeri</string>
+    <string name="reg_gallery_result">%1$d daripada %2$d foto ditambah</string>
+    <string name="reg_gallery_skipped">Foto yang dilangkau perlu ada tepat satu wajah yang jelas dan cukup besar.</string>
+    <string name="sec_person_photos">%1$d foto</string>
+    <string name="sec_add_photos">Tambah foto</string>
+    <string name="live_chip">LANGSUNG · %1$.1f fps · %2$d wajah</string>
+    <string name="live_face_checking">Menyemak…</string>
+    <string name="live_face_unknown">TIDAK DIKENALI</string>
+    <string name="live_face_family">Berdaftar</string>
+    <string name="sec_test_check">Uji semakan CCTV</string>
+    <string name="sec_test_check_desc">Mengambil satu foto dengan kamera belakang selepas kiraan 5 saat dan menjalankan semakan penuh: orang → wajah → FAMILY.</string>
+    <string name="sec_test_countdown">Berdiri di hadapan kamera belakang… %1$d</string>
+    <string name="sec_test_counts">%1$d orang · %2$d wajah</string>
+    <string name="sec_test_err_busy">Peristiwa gerakan sedang berlaku — cuba lagi selepas ia tamat.</string>
+    <string name="sec_test_err_camera">Kamera tidak tersedia — tutup skrin kamera lain dan cuba lagi.</string>
+    <string name="sec_test_err_models">Model masih dimuatkan — cuba lagi dalam beberapa saat.</string>
+    <string name="sec_test_err_face">Semakan wajah gagal — sila hantar log kepada pembangun.</string>
+    <string name="setup_sec_title">3. Kebenaran Kamera Keselamatan</string>
+    <string name="setup_sec_body">Kamera keselamatan memerlukan kebenaran ini supaya penggera boleh berbunyi, menghidupkan skrin di atas skrin kunci dan merakam klip. Anda boleh langkau langkah ini jika tidak menggunakan kamera keselamatan.</string>
+    <string name="setup_perm_notifications">Pemberitahuan</string>
+    <string name="setup_perm_microphone">Mikrofon (bunyi klip)</string>
+    <string name="setup_perm_fullscreen">Amaran skrin penuh</string>
+    <string name="setup_perm_background">Berjalan di latar belakang</string>
+    <string name="setup_sec_allow_runtime">Benarkan pemberitahuan &amp; mikrofon</string>
+    <string name="setup_sec_allow_fullscreen">Benarkan amaran skrin penuh</string>
+    <string name="setup_sec_allow_background">Benarkan berjalan di latar belakang</string>
+    <string name="setup_sec_phone_confirmed">Tetapan telefon disahkan</string>
+    <string name="setup_sec_next_tip">Selepas persediaan, buka tab SECURITY untuk mendaftar wajah FAMILY, kemudian aktifkan Armed.</string>
+    <string name="sec_calibration_line">C(s) = 1 / (1 + e^(−k(s − s0))) · s0 %1$s · k %2$s · FAMILY jika C ≥ %3$s</string>
+    <string name="fire_channel">Amaran kebakaran</string>
+    <string name="fire_alert_title">Amaran kebakaran</string>
+    <string name="fire_alert_text">Kemungkinan kebakaran dikesan di %1$s</string>
+    <string name="fire_alert_heading">AMARAN KEBAKARAN</string>
+    <string name="fire_alert_reason">Indeks VOC %1$s · Indeks NOx %2$s</string>
+    <string name="fire_alert_reason_test">Ujian penggera</string>
+    <string name="lights_channel">Lampu</string>
+    <string name="lights_on_title">Lampu HIDUP · %1$s</string>
+    <string name="lights_off_title">Lampu MATI · %1$s</string>
+    <string name="lights_reason_camera_on">Kamera mengesan lampu dihidupkan.</string>
+    <string name="lights_reason_camera_off">Kamera mengesan lampu dimatikan.</string>
+    <string name="lights_reason_auto_off">Bilik kosong, jadi Auto-off telah mematikan lampu.</string>
+    <string name="lights_reason_schedule_on">Jadual anda telah menghidupkan lampu.</string>
+    <string name="lights_reason_schedule_off">Jadual anda telah mematikan lampu.</string>
+    <string name="lights_reason_manual_on">Anda telah menghidupkan lampu.</string>
+    <string name="lights_reason_manual_off">Anda telah mematikan lampu.</string>
+    <string name="settings_security_header">Keselamatan &amp; kebenaran</string>
+    <string name="settings_all_permissions_ok">Semua kebenaran dibenarkan</string>
+    <string name="settings_tests_header">Ujian</string>
+    <string name="settings_test_fire_alarm">Uji penggera kebakaran</string>
+</resources>
