@@ -14,7 +14,7 @@
 <p align="center">
   <a href="#quick-start">Build the app</a> ·
   <a href="https://junonnnnn.github.io/reWatt-deck/">Pitch deck</a> ·
-  <a href="https://www.youtube.com/watch?v=paHZ6IuO2EI">Watch on YouTube</a> ·
+  <a href="https://youtu.be/bYOACL3d3RM">Watch on YouTube</a> ·
   <a href="docs/user-manual/reWatt-User-Manual.pdf">User manual</a> ·
   <a href="#the-rewatt-module">Hardware</a> ·
   <a href="#mqtt-integration">MQTT integration</a> ·
