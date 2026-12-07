@@ -692,3 +692,16 @@
 .ilmu-word { font-weight: 400; letter-spacing: -0.01em; }
 .ilmu-word b { font-weight: 800; letter-spacing: 0.01em; }
 .ilmu-sep { width: 1px; height: 16px; background: rgba(255, 255, 255, 0.5); }
+
+/* ---------- ILMUcode purple in place of Sime Darby's orange-red ----------
+   The same purple as the event tag above: #9B6BFF, #7C3AED, #5B21B6. */
+/* The −42% sale tag (its two gradients and the eyelet are in index.html) */
+.s8-tag { filter: drop-shadow(0 14px 16px rgba(91, 33, 182, 0.32)); }
+.s8-tag-string { stroke: #B794FF; }
+.s8-tag-k { fill: #D9C8FF; }
+/* The Appendix divider title */
+/* background-image only: the shorthand would reset background-clip: text and paint a solid block */
+.sa-divider-title { background-image: linear-gradient(100deg, #9B6BFF 0%, #7C3AED 52%, #5B21B6 100%); }
+@media print {
+  .sa-divider-title { background: none; color: #7C3AED; -webkit-text-fill-color: #7C3AED; }
+}
